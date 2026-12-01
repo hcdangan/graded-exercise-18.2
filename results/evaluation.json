@@ -3,41 +3,86 @@
   "baseline": [
     {
       "topic_id": "T01",
-      "status": "error",
-      "error_type": "RuntimeError",
+      "memo": "Research Memo \u2014 Rooftop Solar Installation Trends in Northstar\n\nNorthstar\u2019s rooftop solar market expanded in 2025. New installations reached 120 megawatts, up from 100 megawatts in 2024, implying a net addition of 20 megawatts [P01]. The reported metric is new capacity, not electricity generated, so the figures do not quantify actual energy output [P01].\n\nGrowth was driven mainly by the residential segment. Residential rooftop solar capacity increased from 40 megawatts in 2024 to 55 megawatts in 2025, while commercial capacity increased from 60 to 65 megawatts [P02]. Using those figures, residential systems supplied 15 megawatts of the 20-megawatt net increase and commercial systems supplied 5 megawatts [P01][P02]. Commercial capacity remained slightly larger than residential capacity in 2025, but its increase was smaller.\n\nInterpretation: the data indicate continued deployment with a stronger residential contribution. A related signal is that fictional firm Solara sold 4,000 home battery units in 2025 versus 3,000 in 2024 and reduced its average installed battery price from 8,000 to 7,600 credits, excluding maintenance [P03][P04]. However, Solara\u2019s sales count is not the whole market, and the corpus does not show whether these batteries were paired with rooftop solar [P03][P04]. Storage should therefore be treated as context, not evidence of causation.\n\nLimitations: the corpus lacks policy, incentive, electricity-price, financing, interconnection, system-size, intra-Northstar geographic, capacity-factor, and generation data. It also provides no basis for comparing rooftop solar with utility-scale solar or other generation. The trend assessment is limited to installed capacity.\n\nSources\n[P01] Fictional Northstar installation data: 120 MW in 2025 and 100 MW in 2024; installations are new capacity, not generation.\n[P02] Fictional Northstar segment data: residential 40 to 55 MW and commercial 60 to 65 MW, 2024\u20132025.\n[P03] Fictional Solara home-battery sales: 4,000 units in 2025 and 3,000 in 2024; not the entire market.\n[P04] Fictional Solara average installed battery price: 8,000 credits in 2024 and 7,600 credits in 2025; excludes maintenance.",
+      "total_tokens": 3094,
+      "turns": 1,
+      "rejections": 0,
+      "mcp_calls": 0,
+      "status": "completed",
       "checks": {
+        "word_count": 327,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T02",
-      "status": "error",
-      "error_type": "RuntimeError",
+      "memo": "RESEARCH MEMO\n\nTo: Market Intelligence Team\nFrom: Research Desk\nRe: Solara home battery sales and pricing trends, Northstar (2024-2025)\n\nOverview\nSolara's Northstar home battery business expanded in 2025 alongside growth in residential rooftop solar.\n\nSales volume\nSolara sold 4,000 home battery units in Northstar in 2025, up from 3,000 in 2024 \u2014 an increase of 1,000 units, or roughly 33% [P03]. These figures cover Solara only and do not represent the entire market [P03].\n\nPricing\nSolara's average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025, a decline of 400 credits, or 5% [P04]. Reported prices exclude maintenance [P04].\n\nDerived sales value\nMultiplying units by average installed price implies an installed sales value of roughly 24.0 million credits in 2024 (3,000 \u00d7 8,000) and 30.4 million credits in 2025 (4,000 \u00d7 7,600), up about 27%. This is a derived estimate, not reported revenue.\n\nDemand context\nNorthstar residential rooftop solar capacity rose from 40 MW in 2024 to 55 MW in 2025, while total rooftop solar grew from 100 MW to 120 MW [P02][P01]. Installations are measured as new capacity, not electricity generated [P01], so capacity additions are not directly comparable to battery unit sales.\n\nAssessment\nVolume growth (\u224833%) outpaced the price decline (5%), consistent with a scaling market and moderating unit pricing. The corpus does not establish causality between solar growth and battery adoption, nor does it provide competitor prices, market shares, margins, incentives, or per-unit battery capacity. Because maintenance is excluded from pricing [P04], total cost of ownership cannot be assessed.\n\nLimitations\n- Solara unit sales are not total-market figures [P03].\n- Prices exclude maintenance and any ancillary costs [P04].\n- No competitor, margin, or price-tier data are available.\n- Solar figures measure capacity additions, not generation or customer bill savings [P01].\n\nFootnotes\n[P01] Northstar installed 120 MW of rooftop solar in 2025, up from 100 MW in 2024; installations are new capacity, not electricity generated.\n[P02] Residential rooftop solar rose from 40 MW to 55 MW (2024-2025); commercial rose from 60 MW to 65 MW.\n[P03] Solara sold 4,000 units in 2025 versus 3,000 in 2024; the sales count does not represent the entire market.\n[P04] Solara's average installed price declined from 8,000 to 7,600 credits (2024-2025); prices exclude maintenance.",
+      "total_tokens": 3767,
+      "turns": 1,
+      "rejections": 0,
+      "mcp_calls": 0,
+      "status": "completed",
       "checks": {
+        "word_count": 385,
+        "length_pass": false,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": false,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T03",
-      "status": "error",
-      "error_type": "RuntimeError",
+      "memo": "MEMORANDUM\n\nTo: Strategy and Operations Leadership\nFrom: Market Research\nSubject: Assessment of SwiftCart \u2014 Delivery Growth, Reliability and Costs\n\nGrowth. SwiftCart completed 1.0 million deliveries in 2025, up from 800,000 in 2024 \u2014 a 25% year-on-year increase in completed volume [P05].\n\nReliability. The on-time delivery rate improved from 90% to 92% over the same period [P05]. This matters commercially: in the Northstar online grocery survey, 360 of 600 online buyers (60%) valued delivery reliability most [P08]. Demand conditions also expanded, with online grocery buyers rising from 520 to 600 per 1,000 respondents between 2024 and 2025 [P07].\n\nCosts. Average cost per delivery rose from 5.00 to 5.40 credits (+8%), attributed by the company to higher fuel and labour costs [P06]. Unit costs grew more slowly than volume (+8% versus +25%), which may indicate operating leverage, though the corpus contains no revenue or margin data to confirm this.\n\nAssessment. SwiftCart combined strong volume growth with a modest reliability gain, but rising unit costs could pressure margins if pricing cannot be adjusted.\n\nData limitations. (1) SwiftCart's figures appear company-reported, with no independent verification in the corpus. (2) Cost data are averages only; no fixed/variable breakdown, revenue, or profitability is provided. (3) The grocery survey reports respondents, not transaction volumes, so it cannot size SwiftCart's actual market [P07]. (4) The survey did not ask respondents to rank every purchasing factor, so reliability's stated importance may be overstated [P08]. (5) No competitor or market-wide delivery data are available, so SwiftCart's growth cannot be benchmarked against the market.\n\nSources:\n[P05] SwiftCart delivery volumes and on-time rates, 2024\u20132025.\n[P06] SwiftCart average cost per delivery and cited cost drivers.\n[P07] Northstar online grocery survey, respondent counts.\n[P08] Northstar online grocery survey, reliability preference.",
+      "total_tokens": 2265,
+      "turns": 1,
+      "rejections": 0,
+      "mcp_calls": 0,
+      "status": "completed",
       "checks": {
+        "word_count": 291,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T04",
-      "status": "error",
-      "error_type": "RuntimeError",
+      "memo": "MEMORANDUM\n\nRe: Online Grocery Adoption and Delivery Reliability in Northstar\n\nAdoption. Northstar's online grocery adoption increased in 2025. In the regional online grocery survey, 600 of 1,000 respondents reported buying groceries online in 2025, up from 520 of 1,000 in 2024 \u2014 an 8 percentage-point rise [P07]. The survey counts respondents, not transaction volumes, so it measures self-reported participation rather than purchase frequency, order sizes, or market revenue [P07].\n\nReliability as a priority. Among the 600 online buyers surveyed in 2025, 360 (60%) said they valued delivery reliability most [P08]. This indicates reliability is a leading consideration for a majority of online shoppers. However, the survey did not ask respondents to rank every purchasing factor, so the result cannot establish how reliability compares with price, product range, or other criteria on a common ranking scale [P08].\n\nDelivery performance. The only delivery-side evidence in the corpus comes from SwiftCart, a delivery company. SwiftCart completed 1 million deliveries in 2025, up from 800,000 in 2024, while its on-time rate improved from 90% to 92% [P05]. This suggests reliability improved even as volume grew. SwiftCart's deliveries are not broken down by category, however, so grocery-specific reliability cannot be confirmed [P05]. Separately, its average cost per delivery rose from 5.00 to 5.40 credits, which the company attributed to higher fuel and labour costs [P06]; sustained cost increases could affect service pricing.\n\nLimitations. The evidence base is narrow: adoption data cover respondents only [P07]; reliability importance is not ranked against all factors [P08]; SwiftCart figures are company-wide, not grocery-specific, and cover only one carrier [P05][P06]. No grocery retailer reliability or satisfaction data appears in the corpus.\n\nAssessment. Online grocery adoption is rising, reliability matters to most online buyers, and available delivery performance improved modestly, but cost pressures and data gaps warrant caution before drawing firm conclusions.\n\nFootnotes\n[P05] SwiftCart (fictional): 1,000,000 deliveries in 2025 vs. 800,000 in 2024; on-time rate 92% vs. 90%.\n[P06] SwiftCart average cost per delivery: 5.40 credits in 2025 vs. 5.00 in 2024; higher fuel and labour costs cited.\n[P07] Fictional Northstar online grocery survey: 600/1,000 respondents bought online in 2025 vs. 520/1,000 in 2024; respondents, not transactions.\n[P08] 2025 survey: 360 of 600 online buyers valued delivery reliability most; no full ranking of all purchasing factors collected.",
+      "total_tokens": 4558,
+      "turns": 1,
+      "rejections": 0,
+      "mcp_calls": 0,
+      "status": "completed",
       "checks": {
+        "word_count": 391,
+        "length_pass": false,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": false,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T05",
-      "status": "error",
-      "error_type": "RuntimeError",
+      "memo": "MEMORANDUM\n\nSubject: Assessment of CareBridge remote consultations and patient satisfaction\n\nOverview\nCareBridge conducted 24,000 remote consultations in 2025, up from 20,000 in 2024, a 20% increase in volume [P09]. Remote consultations represented 30% of all consultations in 2025 [P09]; if the corpus figures are consistent, this implies a total of roughly 80,000 consultations (derived calculation, not a reported figure).\n\nPatient satisfaction\nReported patient satisfaction with remote consultations rose from 78% in 2024 to 80% in 2025 [P10]. The two-percentage-point gain coincided with the 20% volume expansion, which suggests satisfaction held broadly steady while adoption scaled [P09][P10].\n\nInterpretation\nThe available evidence is directionally positive: faster uptake alongside a slight improvement in satisfaction. However, the corpus does not explain why satisfaction rose, nor does it link satisfaction to clinical quality or outcomes, so the assessment must remain descriptive.\n\nLimitations\n- The satisfaction surveys used different respondents in each year [P10], so the comparison is cross-sectional, not a panel tracking the same patients.\n- Survey sample sizes, margins of error, and methodology are not reported [P10]; the statistical significance of the two-point change cannot be evaluated.\n- No 2024 remote-consultation share is given [P09], so the trend in remote care mix cannot be established.\n- No in-person satisfaction benchmark appears in the corpus, so relative performance is unknown.\n- All figures are fictional and cover a single provider, limiting generalizability [P09][P10].\n\nConclusion\nWithin the corpus, CareBridge shows growing remote consultation use with a modest year-over-year satisfaction gain. The signal is favorable but thin; claims about causation, significance, or quality superiority would require data outside this corpus.\n\nFootnote list\n[P09] Fictional CareBridge consultation volumes, 2024-2025.\n[P10] Fictional CareBridge patient satisfaction survey results, 2024-2025.",
+      "total_tokens": 3883,
+      "turns": 1,
+      "rejections": 0,
+      "mcp_calls": 0,
+      "status": "completed",
       "checks": {
+        "word_count": 279,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     }
@@ -45,41 +90,874 @@
   "multi_agent": [
     {
       "topic_id": "T01",
-      "status": "error",
-      "error_type": "NotImplementedError",
+      "topic": "Assess rooftop solar installation trends in Northstar.",
+      "memo": "Northstar Rooftop Solar Installation Trends\n\nNorthstar\u2019s rooftop solar market expanded in 2025, with total new installed capacity rising from 100 megawatts in 2024 to 120 megawatts in 2025 [P01]. That year-over-year increase of 20 megawatts represents growth of 20 percent. The figures measure newly installed capacity, not electricity generated, so they describe build activity rather than actual output or utilization [P01].\n\nGrowth was concentrated in the residential segment. Residential rooftop solar installations increased from 40 megawatts in 2024 to 55 megawatts in 2025, a gain of 15 megawatts [P02]. Commercial installations increased from 60 megawatts to 65 megawatts over the same period, a smaller gain of 5 megawatts [P02]. Read together, the segment totals are consistent with the regional totals: residential and commercial capacity sums to 100 megawatts in 2024 and 120 megawatts in 2025 [P01][P02].\n\nIn share terms, residential capacity rose from 40 percent of the 2024 total to 45.8 percent of the 2025 total, while commercial capacity fell from 60 percent to 54.2 percent [P01][P02]. The residential segment therefore accounted for 75 percent of the net capacity added between 2024 and 2025 [P02].\n\nKey limitations should temper interpretation. The evidence covers only two years, so it cannot establish whether the 2025 pace is part of a durable trend [P01][P02]. It also lacks data on system counts, average system size, customer economics, grid interconnection queues, policy changes, and seasonal or weather effects. Because installations are measured as capacity rather than generation, the figures say nothing about realized energy production [P01]. Finally, the supplied material does not break out other sectors, such as industrial or community solar, so the residential-commercial split may omit activity outside those categories.\n\nFootnotes:\n[P01] Supplied evidence for Northstar regional rooftop solar capacity, 2024-2025, and the statement that installations are measured as new capacity rather than electricity generated.\n[P02] Supplied evidence for Northstar residential and commercial rooftop solar capacity changes, 2024-2025.",
+      "total_tokens": 7604,
+      "turns": 4,
+      "rejections": 0,
+      "mcp_calls": 3,
+      "status": "completed",
+      "status_reason": "reviewer accepted the memo",
+      "model": "LongCat-2.5",
+      "reviewer_model": "laya",
+      "review_mode": "single",
+      "votes": [
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.0654,
+          "reasons": [
+            "System One chunk 2/2: citation coverage incomplete",
+            "System One chunk 2/2: tone/structure needs work"
+          ],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2673,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "per_call_usage": [
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "616e05e0e006455d9f884258baf5586c",
+          "usage": {
+            "completion_tokens": 38,
+            "prompt_tokens": 339,
+            "total_tokens": 377,
+            "completion_tokens_details": {
+              "reasoning_tokens": 25
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "835aac7f389b443d9d27a6779b8d58ea",
+          "usage": {
+            "completion_tokens": 89,
+            "prompt_tokens": 339,
+            "total_tokens": 428,
+            "completion_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "2913c816356047e1b6428167d9ec4e36",
+          "usage": {
+            "completion_tokens": 3205,
+            "prompt_tokens": 331,
+            "total_tokens": 3536,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2640
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "46b9096e54054e97b351e8cf1c5fa213",
+          "usage": {
+            "completion_tokens": 251,
+            "prompt_tokens": 339,
+            "total_tokens": 590,
+            "completion_tokens_details": {
+              "reasoning_tokens": 239
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2673,
+            "output_tokens": 0,
+            "total_tokens": 2673
+          }
+        }
+      ],
+      "compaction_count": 0,
+      "trace_path": "C:\\code\\graded-exercise-18.2\\traces\\run-T01.jsonl",
+      "scratchpad_path": "C:\\code\\graded-exercise-18.2\\scratchpad\\run-T01.json",
+      "trace_pattern_ok": true,
+      "resumed": false,
       "checks": {
+        "word_count": 321,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T02",
-      "status": "error",
-      "error_type": "NotImplementedError",
+      "topic": "Assess Solara home battery sales and pricing trends.",
+      "memo": "Solara Home Battery Sales and Pricing Trends\n\nSolara's Northstar home battery sales rose from 3,000 units in 2024 to 4,000 units in 2025, an increase of 1,000 units and about one-third over the year [P03]. The fictional firm's average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025, a decline of 400 credits or 5 percent [P04]. Read together, the two series describe higher volume alongside lower average installed pricing, which is consistent with demand expanding while unit revenue collected at installation declines. The direction of the price change is downward, and the direction of the volume change is upward; however, the supplied snippets do not provide quarterly timing, product mix, capacity, customer segments, incentives, warranty terms, financing, competitor actions, or the reasons behind the price move. Those missing details matter because a lower average installed price could reflect a shift toward smaller systems, promotional discounting, richer included equipment, or a response to cost changes rather than a simple across-the-board cut [P04]. Likewise, the 1,000-unit gain shows growth for Solara but not necessarily for the wider market, because the sales count does not represent the entire market [P03]. The prices also exclude maintenance, so they should not be read as full lifetime ownership costs [P04]. For planning, the safest reading is therefore descriptive rather than causal: volumes improved and the average transaction price fell [P03][P04], but the data cannot establish whether the price change drove the volume change. On the available evidence, Solara grew unit sales while reducing average installed price in Northstar between 2024 and 2025, but the record is too narrow to judge profitability, market share, price realism, or durability of demand.\n\nFootnotes:\n[P03] Solara sold 4,000 home battery units in Northstar in 2025 versus 3,000 in 2024; its sales count does not represent the entire market.\n[P04] Solara's average installed price was 8,000 credits in 2024 and 7,600 credits in 2025; these prices exclude maintenance.",
+      "total_tokens": 8021,
+      "turns": 4,
+      "rejections": 0,
+      "mcp_calls": 3,
+      "status": "completed",
+      "status_reason": "reviewer accepted the memo",
+      "model": "LongCat-2.5",
+      "reviewer_model": "laya",
+      "review_mode": "single",
+      "votes": [
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.0409,
+          "reasons": [],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2622,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "per_call_usage": [
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "1f6564628dd24dccb6e7dc96fe200960",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 340,
+            "total_tokens": 354,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "4a1cf47386a9468ebf90a3c568ed2792",
+          "usage": {
+            "completion_tokens": 111,
+            "prompt_tokens": 340,
+            "total_tokens": 451,
+            "completion_tokens_details": {
+              "reasoning_tokens": 100
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "b6fb6d7e-b2fe-4693-9f40-36ee50d3852d",
+          "usage": {
+            "completion_tokens": 3773,
+            "prompt_tokens": 324,
+            "total_tokens": 4097,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3254
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "ed111b2dcf12446cac0b197bb567f7bf",
+          "usage": {
+            "completion_tokens": 157,
+            "prompt_tokens": 340,
+            "total_tokens": 497,
+            "completion_tokens_details": {
+              "reasoning_tokens": 145
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2622,
+            "output_tokens": 0,
+            "total_tokens": 2622
+          }
+        }
+      ],
+      "compaction_count": 0,
+      "trace_path": "C:\\code\\graded-exercise-18.2\\traces\\run-T02.jsonl",
+      "scratchpad_path": "C:\\code\\graded-exercise-18.2\\scratchpad\\run-T02.json",
+      "trace_pattern_ok": true,
+      "resumed": false,
       "checks": {
+        "word_count": 333,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T03",
-      "status": "error",
-      "error_type": "NotImplementedError",
+      "topic": "Assess SwiftCart delivery growth, reliability and costs.",
+      "memo": "SwiftCart delivery growth, reliability and costs\n\nSwiftCart appears to have grown rapidly while modestly improving reliability, but unit costs moved in the wrong direction. Deliveries completed rose from 800,000 in 2024 to 1 million in 2025, a 25% increase; the on-time delivery rate rose from 90% to 92% over the same period [P05]. The scale gain is substantial, and the two-point reliability gain is positive, though it still implies that roughly 80,000 deliveries in 2025 were not on time if the 92% figure is applied to the 1 million completed deliveries [P05]. Cost performance weakened: average cost per delivery increased from 5.00 credits in 2024 to 5.40 credits in 2025, with higher fuel and labour costs cited in the annual report [P06]. That is an 8% rise in unit cost, while volume rose 25%, suggesting cost inflation rather than volume discounts drove the per-delivery increase; the snippets do not provide total operating cost, so this interpretation cannot be confirmed. Demand context also supports attention to service quality: in a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most [P08]. That equals 60% of respondents, but the survey did not ask respondents to rank every purchasing factor, so reliability may be understated or overstated relative to factors that were not prompted. Overall, the evidence points to growth with reliability improving slightly and costs rising faster than service gains. Limitations are material: the company is described as fictional, the annual report is not independently verified, definitions of on-time delivery and cost per delivery are not supplied, and the preference survey covers only 600 online buyers without full ranking data [P05][P06][P08].\n\nFootnotes:\n[P05] SwiftCart completed 800,000 deliveries in 2024 and 1 million in 2025; on-time delivery rose from 90% to 92%.\n[P06] Average cost per delivery rose from 5.00 credits in 2024 to 5.40 credits in 2025; higher fuel and labour costs were cited.\n[P08] In a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most; respondents were not asked to rank every purchasing factor.",
+      "total_tokens": 8573,
+      "turns": 4,
+      "rejections": 0,
+      "mcp_calls": 3,
+      "status": "completed",
+      "status_reason": "reviewer accepted the memo",
+      "model": "LongCat-2.5",
+      "reviewer_model": "laya",
+      "review_mode": "single",
+      "votes": [
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.089,
+          "reasons": [],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2661,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "per_call_usage": [
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "a4310d691cea489fb655cc92b8f5614c",
+          "usage": {
+            "completion_tokens": 114,
+            "prompt_tokens": 340,
+            "total_tokens": 454,
+            "completion_tokens_details": {
+              "reasoning_tokens": 101
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "c86c0660cec540538bd41a64dabe05b6",
+          "usage": {
+            "completion_tokens": 195,
+            "prompt_tokens": 340,
+            "total_tokens": 535,
+            "completion_tokens_details": {
+              "reasoning_tokens": 184
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "87e71412f75c48f9b57c1fd9d1de60b9",
+          "usage": {
+            "completion_tokens": 4064,
+            "prompt_tokens": 364,
+            "total_tokens": 4428,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3489
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "a15c8275-1620-4a0c-9432-e8f0f9c2d1ad",
+          "usage": {
+            "completion_tokens": 155,
+            "prompt_tokens": 340,
+            "total_tokens": 495,
+            "completion_tokens_details": {
+              "reasoning_tokens": 143
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2661,
+            "output_tokens": 0,
+            "total_tokens": 2661
+          }
+        }
+      ],
+      "compaction_count": 0,
+      "trace_path": "C:\\code\\graded-exercise-18.2\\traces\\run-T03.jsonl",
+      "scratchpad_path": "C:\\code\\graded-exercise-18.2\\scratchpad\\run-T03.json",
+      "trace_pattern_ok": true,
+      "resumed": false,
       "checks": {
+        "word_count": 349,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T04",
-      "status": "error",
-      "error_type": "NotImplementedError",
+      "topic": "Assess online grocery adoption and delivery reliability in Northstar.",
+      "memo": "Online Grocery Adoption and Delivery Reliability in Northstar\n\nNorthstar online grocery adoption moved higher between 2024 and 2025, but the evidence supports a measured read rather than a broad conclusion. In the survey, 600 of 1,000 respondents bought groceries online in 2025, compared with 520 of 1,000 in 2024 [P07]. That is 60 percent versus 52 percent of respondents, an eight-percentage-point increase in reported online buying [P07]. Because the survey counts respondents rather than transaction volumes, the figures describe participation, not sales value, order frequency, or basket size [P07].\n\nDelivery reliability appears salient among online buyers, though its standing relative to other factors is limited by the question design. Of the 600 respondents who bought groceries online in 2025, 360 valued delivery reliability most [P08]. This equals 60 percent of online buyers in that survey [P08]. The survey did not ask respondents to rank every purchasing factor, so the result does not establish that reliability outweighed price, assortment, speed, or other criteria [P08].\n\nFor planning, the data suggest a larger pool of online grocery buyers and a sizable group for whom dependable delivery is the top concern. The increase should not be read as proof of durable demand; the supplied findings do not isolate new, returning, or more frequent buyers. The reliability result is perception-based: it records what online buyers valued most, not measured fulfillment performance [P08]. They also do not quantify repeat purchase rates, on-time performance, substitutions, or capacity constraints. These cautions matter because adoption and reliability are separate measures. A follow-up could test whether reliability perceptions align with operational delivery outcomes before major changes are made.\n\nFootnotes:\n[P07] Northstar online grocery survey; 600 of 1,000 respondents bought online in 2025 versus 520 of 1,000 in 2024; counts respondents, not transaction volumes.\n[P08] 2025 online grocery survey; 360 of 600 online buyers valued delivery reliability most; respondents were not asked to rank every purchasing factor.",
+      "total_tokens": 32201,
+      "turns": 8,
+      "rejections": 2,
+      "mcp_calls": 3,
+      "status": "completed",
+      "status_reason": "reviewer accepted the memo",
+      "model": "LongCat-2.5",
+      "reviewer_model": "laya",
+      "review_mode": "single",
+      "votes": [
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.1162,
+          "reasons": [
+            "System One chunk 2/2: citation coverage incomplete"
+          ],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2541,
+            "output_tokens": 0
+          }
+        },
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.0156,
+          "reasons": [
+            "System One chunk 1/2: citation coverage incomplete"
+          ],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2541,
+            "output_tokens": 0
+          }
+        },
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.0234,
+          "reasons": [
+            "System One chunk 1/2: citation coverage incomplete"
+          ],
+          "error": null,
+          "chunks": 2,
+          "usage": {
+            "input_tokens": 2553,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "per_call_usage": [
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "edfcf90116a84358ba7586a68fd08388",
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 341,
+            "total_tokens": 382,
+            "completion_tokens_details": {
+              "reasoning_tokens": 28
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "9a5df8eeacfa42e2bf324f25811ebf6b",
+          "usage": {
+            "completion_tokens": 234,
+            "prompt_tokens": 341,
+            "total_tokens": 575,
+            "completion_tokens_details": {
+              "reasoning_tokens": 223
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "a1203bf3eca742e3b6df12318b96b105",
+          "usage": {
+            "completion_tokens": 7105,
+            "prompt_tokens": 330,
+            "total_tokens": 7435,
+            "completion_tokens_details": {
+              "reasoning_tokens": 6622
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "4b470f1c3560424bb39a8285be2a8b8c",
+          "usage": {
+            "completion_tokens": 275,
+            "prompt_tokens": 341,
+            "total_tokens": 616,
+            "completion_tokens_details": {
+              "reasoning_tokens": 263
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2541,
+            "output_tokens": 0,
+            "total_tokens": 2541
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "b5c0208e42184aa4b9a9b68669f3381c",
+          "usage": {
+            "completion_tokens": 130,
+            "prompt_tokens": 343,
+            "total_tokens": 473,
+            "completion_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "20f0eba13bee4284b212918f9346958e",
+          "usage": {
+            "completion_tokens": 4701,
+            "prompt_tokens": 379,
+            "total_tokens": 5080,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4207
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "7b1ce1576a4140bbbb7301f9c6f8383b",
+          "usage": {
+            "completion_tokens": 2260,
+            "prompt_tokens": 341,
+            "total_tokens": 2601,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2248
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2541,
+            "output_tokens": 0,
+            "total_tokens": 2541
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "0b771e8585194ac0b07bb2add34c529f",
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 343,
+            "total_tokens": 463,
+            "completion_tokens_details": {
+              "reasoning_tokens": 109
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "5d1636190485420b86038d61b175b73c",
+          "usage": {
+            "completion_tokens": 6082,
+            "prompt_tokens": 379,
+            "total_tokens": 6461,
+            "completion_tokens_details": {
+              "reasoning_tokens": 5575
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "e0e36b4ee7a2495cb2772a5242e5b87d",
+          "usage": {
+            "completion_tokens": 139,
+            "prompt_tokens": 341,
+            "total_tokens": 480,
+            "completion_tokens_details": {
+              "reasoning_tokens": 126
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 2553,
+            "output_tokens": 0,
+            "total_tokens": 2553
+          }
+        }
+      ],
+      "compaction_count": 0,
+      "trace_path": "C:\\code\\graded-exercise-18.2\\traces\\run-T04.jsonl",
+      "scratchpad_path": "C:\\code\\graded-exercise-18.2\\scratchpad\\run-T04.json",
+      "trace_pattern_ok": true,
+      "resumed": false,
       "checks": {
+        "word_count": 320,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     },
     {
       "topic_id": "T05",
-      "status": "error",
-      "error_type": "NotImplementedError",
+      "topic": "Assess CareBridge remote consultations and patient satisfaction.",
+      "memo": "CareBridge Remote Consultations and Patient Satisfaction\n\nCareBridge\u2019s remote-consultation service appears to be expanding while patient satisfaction remains high and edges upward. The provider recorded 24,000 remote consultations in 2025, up from 20,000 in 2024, an increase of 4,000 consultations or 20% [P09]. Remote visits represented 30% of total consultations in 2025 [P09]. On experience, the patient survey reported 80% satisfaction with remote consultations in 2025, compared with 78% in 2024 [P10]. The two-percentage-point gain is directionally positive, but it should not be read as strong evidence of improvement because the surveys used different respondents each year [P10]. Without a panel design, sampling frame, response rate, confidence intervals, or case-mix detail, the change could reflect composition differences, seasonal effects, or ordinary survey noise rather than a real shift in care quality.\n\nOperationally, the volume growth suggests rising adoption or capacity. If remote visits were 30% of all consultations in 2025 [P09], total consultations implied by that share were about 80,000; that arithmetic is derived only from the supplied figures and should be treated as an estimate. This estimate also assumes the reported share applies to the same consultation population as the count [P09]. Satisfaction at roughly four-fifths of respondents is consistent with broad acceptance, but the survey\u2019s representativeness and question wording are not provided. The evidence also describes CareBridge and the survey as fictional [P09][P10], so these results are illustrative and cannot support external benchmarking, regulatory judgments, or investment decisions. A stronger assessment would use consistent respondents, disclosed denominators, segmented outcomes by specialty and modality, and validated experience measures before crediting the service with measurable quality gains.\n\nFootnotes:\n[P09] Source describes CareBridge as a fictional provider; it reports 24,000 remote consultations in 2025, 20,000 in 2024, and a 30% remote share of total consultations in 2025.\n[P10] Source describes a fictional patient survey; it reports 80% satisfaction in 2025 versus 78% in 2024 and states that different respondents were used each year.",
+      "total_tokens": 8887,
+      "turns": 4,
+      "rejections": 0,
+      "mcp_calls": 3,
+      "status": "completed",
+      "status_reason": "reviewer accepted the memo",
+      "model": "LongCat-2.5",
+      "reviewer_model": "laya",
+      "review_mode": "single",
+      "votes": [
+        {
+          "variant": 0,
+          "model": "laya",
+          "decision": "accept",
+          "confidence": 0.0405,
+          "reasons": [
+            "System One chunk 3/3: tone/structure needs work"
+          ],
+          "error": null,
+          "chunks": 3,
+          "usage": {
+            "input_tokens": 3276,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "per_call_usage": [
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "e76eba4afba2404caa47f3be1e5b2a40",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 339,
+            "total_tokens": 398,
+            "completion_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "71f712fac17a4d5184e87172f3b5ddac",
+          "usage": {
+            "completion_tokens": 147,
+            "prompt_tokens": 339,
+            "total_tokens": 486,
+            "completion_tokens_details": {
+              "reasoning_tokens": 136
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "writer",
+          "model": "LongCat-2.5",
+          "response_id": "d8c60a1b29004772b169b0ea03ee6bdc",
+          "usage": {
+            "completion_tokens": 3844,
+            "prompt_tokens": 328,
+            "total_tokens": 4172,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3302
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "supervisor",
+          "model": "LongCat-2.5",
+          "response_id": "a207b9d4-3a82-48a9-a6bf-438bd605d452",
+          "usage": {
+            "completion_tokens": 216,
+            "prompt_tokens": 339,
+            "total_tokens": 555,
+            "completion_tokens_details": {
+              "reasoning_tokens": 204
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 256,
+              "audio_tokens": 0,
+              "image_tokens": 0,
+              "video_tokens": 0,
+              "text_tokens": 0,
+              "cache_write_tokens": 0
+            }
+          }
+        },
+        {
+          "node": "reviewer",
+          "model": "laya",
+          "source": "system_one",
+          "usage": {
+            "input_tokens": 3276,
+            "output_tokens": 0,
+            "total_tokens": 3276
+          }
+        }
+      ],
+      "compaction_count": 0,
+      "trace_path": "C:\\code\\graded-exercise-18.2\\traces\\run-T05.jsonl",
+      "scratchpad_path": "C:\\code\\graded-exercise-18.2\\scratchpad\\run-T05.json",
+      "trace_pattern_ok": true,
+      "resumed": false,
       "checks": {
+        "word_count": 330,
+        "length_pass": true,
+        "citation_present": true,
+        "invalid_citations": [],
+        "automatic_checks_pass": true,
         "rubric_pass": null
       }
     }

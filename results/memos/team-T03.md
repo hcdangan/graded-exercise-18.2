@@ -1,0 +1,12 @@
+# team T03 — status: completed
+
+word_count=349 length_pass=True citations=True invalid=[]
+
+SwiftCart delivery growth, reliability and costs
+
+SwiftCart appears to have grown rapidly while modestly improving reliability, but unit costs moved in the wrong direction. Deliveries completed rose from 800,000 in 2024 to 1 million in 2025, a 25% increase; the on-time delivery rate rose from 90% to 92% over the same period [P05]. The scale gain is substantial, and the two-point reliability gain is positive, though it still implies that roughly 80,000 deliveries in 2025 were not on time if the 92% figure is applied to the 1 million completed deliveries [P05]. Cost performance weakened: average cost per delivery increased from 5.00 credits in 2024 to 5.40 credits in 2025, with higher fuel and labour costs cited in the annual report [P06]. That is an 8% rise in unit cost, while volume rose 25%, suggesting cost inflation rather than volume discounts drove the per-delivery increase; the snippets do not provide total operating cost, so this interpretation cannot be confirmed. Demand context also supports attention to service quality: in a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most [P08]. That equals 60% of respondents, but the survey did not ask respondents to rank every purchasing factor, so reliability may be understated or overstated relative to factors that were not prompted. Overall, the evidence points to growth with reliability improving slightly and costs rising faster than service gains. Limitations are material: the company is described as fictional, the annual report is not independently verified, definitions of on-time delivery and cost per delivery are not supplied, and the preference survey covers only 600 online buyers without full ranking data [P05][P06][P08].
+
+Footnotes:
+[P05] SwiftCart completed 800,000 deliveries in 2024 and 1 million in 2025; on-time delivery rose from 90% to 92%.
+[P06] Average cost per delivery rose from 5.00 credits in 2024 to 5.40 credits in 2025; higher fuel and labour costs were cited.
+[P08] In a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most; respondents were not asked to rank every purchasing factor.

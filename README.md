@@ -1,59 +1,127 @@
-# Week 18 Research Memo Generator — learner starter
+# Week 18 Research Memo Generator — multi-agent implementation
 
-This starter provides the promised fictional corpus, MCP server, five fixed topics, a single-agent baseline and an evaluation runner, plus a LangGraph supervisor template. It is not a completed solution. Implement the TODOs in `team.py`; use the same corpus, model, rubric, and topics for both systems. No real market data is included.
+A LangGraph supervisor team that turns the fictional 12-paragraph corpus into a cited,
+250–350-word research memo, with real MCP retrieval, persistent resumable state,
+rolling-summary memory, traces, and an honest comparison against the single-agent
+baseline. No real market data; no secrets in code or logs.
 
 ## Setup
 
-Use Python 3.11 or later. In a terminal at this folder:
+Python 3.11+ (developed on 3.14). From the repository root:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python check_server.py
+source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt  # mcp, langgraph
+python check_server.py           # real stdio MCP check, no API key needed
 ```
 
-The last command launches the MCP server via stdio, lists its resources and tools, reads both resources, and searches for `solar`. It requires no API key. Ensure Vocareum allows package installation and subprocesses; ask your course team if these are unavailable.
+### Model configuration (`.env`, gitignored)
 
-## Using the OpenAI access provided in Vocareum
+The file has two sections; `MODEL_NAME` appears in both, so tooling parses it by
+section (`llm_client.load_settings`):
 
-Your programme provides OpenAI API access through Vocareum. You do not need to purchase a personal OpenAI subscription or API key for this assignment. Use the course-provided access and contact the course team if the key, model, endpoint or available quota is unclear. The exact environment-variable names and supported models depend on the lab configuration.
+```text
+# Main LLM
+MODEL_API_KEY=...        # LongCat-2.5 endpoint credentials
+MODEL_BASE_URL=...
+MODEL_NAME=LongCat-2.5   # exact model id advertised by GET {base}/models
 
-The supplied `baseline.py` reads three environment variables: `MODEL_API_KEY`, `MODEL_BASE_URL` and `MODEL_NAME`. If your course instructions confirm that the lab exposes its key as `OPENAI_API_KEY`, you can set the baseline's key variable from it without displaying the key:
+# System One Model
+LAYA_API_KEY=...
+LAYA_BASE_URL=http://localhost:11435/v1/systemone
+MODEL_NAME=laya          # reviewer model (System One / Laya)
+```
+
+Export the sections into your shell before running the evaluator (Windows PowerShell;
+POSIX: `set -a; . ./.env; set +a` loses the duplicate-name distinction, so prefer the
+section-aware snippet below / the lab's own environment):
+
+```powershell
+$section='Main LLM'; Get-Content .env | ForEach-Object {
+  $line=$_.Trim(); if($line -eq ''){return}
+  if($line.StartsWith('#')){ $script:section=$line.TrimStart('#').Trim(); return }
+  if($line -match '^([A-Za-z_][A-Za-z0-9_]*)=(.*)$'){
+    $k=$matches[1]; $v=$matches[2]
+    if($k -eq 'MODEL_NAME' -and $script:section -ne 'Main LLM'){return}
+    Set-Item -Path "env:$k" -Value $v } }
+```
+
+Presence check (never prints values):
+`python -c "import os; print({n: bool(os.getenv(n)) for n in ('MODEL_API_KEY','MODEL_BASE_URL','MODEL_NAME','LAYA_BASE_URL')})"`
+
+If a configured `MODEL_NAME` is rejected by the provider, the code checks the advertised
+catalog and resolves a trailing `*` wildcard (e.g. `LongCat-2.5*` → `LongCat-2.5`);
+anything else raises a clear configuration error listing valid ids.
+
+## Run
 
 ```bash
-export MODEL_API_KEY="$OPENAI_API_KEY"
+python evaluate.py --output results/evaluation.json      # baseline + team, all five topics
+python -c "import json,team; print(json.dumps(team.run_topic('Assess Solara home battery sales and pricing trends.','T02'), indent=2))"
 ```
 
-If the key is available under a different variable name, use the name specified by the course team instead. If Vocareum already sets `MODEL_API_KEY`, leave it unchanged. If the key is not exposed as an environment variable, follow the lab's secure access instructions or ask the course team how to configure the baseline. Do not paste the key into code, a notebook, screenshots or a submitted `.env` file, and do not print it in the terminal.
+Default-off stretch flags: `TEAM_REVIEW_MODE=vote`, `TEAM_PLANNER=1`,
+`EXTRA_CORPUS_DIR=<folder>`. See `STRETCH.md`.
 
-Set the endpoint and model using the values confirmed for your lab:
+## Architecture
 
-```bash
-export MODEL_BASE_URL='COURSE_CONFIRMED_ENDPOINT'
-export MODEL_NAME='COURSE_CONFIRMED_MODEL_NAME'
+```
+START -> entry -> [planner*] -> supervisor -> researcher -> supervisor -> writer
+                                     -> supervisor -> reviewer -> accept | revise -> writer ...
+                              supervisor -> END (completed | escalated_*)
 ```
 
-Replace both placeholders with the values provided by the course team. The standard OpenAI API endpoint is `https://api.openai.com/v1`; use it only if the course confirms that the lab connects directly to OpenAI. A Vocareum proxy may require a different endpoint. Select an enabled model, rather than assuming any particular model is available. If `MODEL_BASE_URL` or `MODEL_NAME` is already set correctly in the lab, do not overwrite it.
+* **Supervisor** — the only router. Each turn it asks the Main LLM with exactly three
+  typed handoff tools, then validates the proposal against a deterministic policy that
+  enforces the 8-turn cap and 3-rejection cap. Policy always wins on disagreement;
+  malformed output falls back to the policy. Scratchpad is written atomically after
+  every supervisor turn.
+* **Researcher** — the only node using MCP. A genuine stdio client opens
+  `mcp_server.py`, validates `search_corpus` and its input schema, runs 2–3 focused
+  queries, deduplicates/validates `P\d{2}` sources, ranks by topic overlap, splits dense
+  paragraphs, and returns 3–5 snippets. It never reads corpus files or calls the LLM.
+* **Writer** — shared state only. Produces JSON `{title, body, footnotes}`, body target
+  ~250–285 words so the rendered memo stays in 250–350; one JSON repair attempt; usage
+  recorded per call.
+* **Reviewer** — memo + static rubric only. Deterministic hard checks (length body and
+  rendered, citation presence/validity/footnote coverage, numeric-claim citations, tone,
+  limitations) plus a System One **Laya** typed-decision pass over chunked excerpts.
+  Hard failures always force `revise`; Laya unreachable falls back to deterministic
+  checks with an explicit reason. It never sees snippets/topic/corpus.
+* **Memory** — `messages` log with estimated tokens; when estimates exceed 8,000 the
+  supervisor replaces old messages with one deterministic structured summary plus a
+  small recent window (`last_compacted_message_count` makes it idempotent).
+* **Resume** — `scratchpad/run-<id>.json` stores `pending_role`; `entry` re-enters the
+  pending worker directly. Terminal runs are never silently restarted; invalid schemas
+  are rejected with a log line.
+* **Traces** — `traces/run-<id>.jsonl`, one JSON event per line (handoffs, MCP calls,
+  verdicts, compaction, scratchpad writes, sanitized errors).
 
-To check whether all three settings are present without exposing their values, run:
+`total_tokens` sums provider-reported totals for chat calls and System One input+output;
+if any call lacks usage it becomes `null` rather than a partial sum.
 
-```bash
-python -c 'import os; names=("MODEL_API_KEY", "MODEL_BASE_URL", "MODEL_NAME"); [print(n + ": " + ("set" if os.getenv(n) else "not set")) for n in names]'
-```
+## Evaluation
 
-This checks presence only; it does not verify that the key, endpoint, model or quota works. Run `python evaluate.py --output results/evaluation.json` to exercise the baseline after setup; check the output file for each run's `status`. The team entries will report errors until `team.run_topic` is implemented. If configuration or model access fails, contact the course team; do not create a personal paid account. The baseline sends the fictional corpus to the configured provider. Use the same approved model and settings for both approaches and report any differences.
+`results/evaluation.json` is the untouched harness output; `results/manual_review.md`
+records the manual rubric decisions; `results/comparison.md` has the failure-rate /
+error-amplification discussion. Per-topic evidence: `traces/run-T0*.jsonl`,
+`scratchpad/run-T0*.json`.
 
-## Files and tasks
+| topic | team status | turns | rejections | mcp_calls | tokens | baseline status |
+|---|---|---|---|---|---|---|
+| T01–T05 | see `results/evaluation.json` | | | | | |
 
-* `data/market_corpus.md` contains 12 numbered fictional paragraphs. `data/corpus.csv` contains exactly the same paragraphs with stable citation IDs; `data/glossary.md` defines terms.
-* `mcp_server.py` exposes the CSV and glossary as MCP resources and `search_corpus` as a tool. `check_server.py` demonstrates a real stdio client and tool call. Adapt the client pattern for the Researcher.
-* `topics.json` contains five fixed topic IDs and prompts. IDs are reproducibility labels, not random-number seeds. If your model supports a random seed, document its setting separately.
-* `team.py` contains state and routing scaffolding. Implement the supervisor, three workers, typed handoffs, MCP retrieval, state persistence/resume, memory compaction and trace collection. The supplied template intentionally raises `NotImplementedError`.
-* `baseline.py` is a provided single-agent comparator. `evaluate.py` runs both systems on all five topics and writes JSON. It records failures honestly; an incomplete team yields error records, not successful results.
+Manual rubric review: pending / recorded in `results/manual_review.md` (reviewer: the
+learner; `rubric_pass` is only set there, never in the harness file).
 
-Run `python evaluate.py --output results/evaluation.json` after configuring the model and implementing `team.run_topic`. It can be run earlier to check integration, but the team entries will report errors. See `EVALUATION.md` for return format, metrics and limitations. Generated results are your own; no precomputed successful result is provided.
+## Limitations
 
-## Deliverables
-
-Submit the complete implementation and generated evidence as required by the LMS. The original assignment specifies a code ZIP and PDF report. Provide a concise project README (at most one page), and exclude credentials, `.venv`, caches and unrelated files. Do not share this starter as a solution.
+* The reviewer checks rubric surface (length, citation form/coverage, tone); it cannot
+  verify factual support — that requires the manual review.
+* Compaction triggers only above an estimated 8,000 message tokens; short seed runs
+  may stay below it. `tests/test_memory.py::test_synthetic_over_8000_fires_once_and_logs_trace`
+  proves the mechanism deterministically; seed-run truth is reported, not claimed.
+* The baseline sees the whole corpus in one call while the team retrieves excerpts in
+  several calls; token comparisons are indicative, not a controlled experiment.
+* `EXTRA_CORPUS_DIR` is exposure-only (see `STRETCH.md`); graded runs keep it off.

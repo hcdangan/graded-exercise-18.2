@@ -1,0 +1,11 @@
+# team T02 — status: completed
+
+word_count=333 length_pass=True citations=True invalid=[]
+
+Solara Home Battery Sales and Pricing Trends
+
+Solara's Northstar home battery sales rose from 3,000 units in 2024 to 4,000 units in 2025, an increase of 1,000 units and about one-third over the year [P03]. The fictional firm's average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025, a decline of 400 credits or 5 percent [P04]. Read together, the two series describe higher volume alongside lower average installed pricing, which is consistent with demand expanding while unit revenue collected at installation declines. The direction of the price change is downward, and the direction of the volume change is upward; however, the supplied snippets do not provide quarterly timing, product mix, capacity, customer segments, incentives, warranty terms, financing, competitor actions, or the reasons behind the price move. Those missing details matter because a lower average installed price could reflect a shift toward smaller systems, promotional discounting, richer included equipment, or a response to cost changes rather than a simple across-the-board cut [P04]. Likewise, the 1,000-unit gain shows growth for Solara but not necessarily for the wider market, because the sales count does not represent the entire market [P03]. The prices also exclude maintenance, so they should not be read as full lifetime ownership costs [P04]. For planning, the safest reading is therefore descriptive rather than causal: volumes improved and the average transaction price fell [P03][P04], but the data cannot establish whether the price change drove the volume change. On the available evidence, Solara grew unit sales while reducing average installed price in Northstar between 2024 and 2025, but the record is too narrow to judge profitability, market share, price realism, or durability of demand.
+
+Footnotes:
+[P03] Solara sold 4,000 home battery units in Northstar in 2025 versus 3,000 in 2024; its sales count does not represent the entire market.
+[P04] Solara's average installed price was 8,000 credits in 2024 and 7,600 credits in 2025; these prices exclude maintenance.
