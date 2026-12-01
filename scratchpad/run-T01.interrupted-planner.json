@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "topic_id": "T01",
+  "updated_at": "2026-12-01T05:39:35Z",
+  "status": "in_progress",
+  "state": {
+    "topic": "Assess rooftop solar installation trends in Northstar.",
+    "snippets": [
+      {
+        "text": "In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024.",
+        "source": "P01"
+      },
+      {
+        "text": "Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025.",
+        "source": "P02"
+      },
+      {
+        "text": "Installations are measured as new capacity, not electricity generated.",
+        "source": "P01"
+      },
+      {
+        "text": "Commercial installations increased from 60 to 65 megawatts over the same period.",
+        "source": "P02"
+      }
+    ],
+    "draft_memo": null,
+    "review_verdict": null,
+    "turn_count": 2,
+    "summary": "",
+    "status": "in_progress",
+    "topic_id": "T01",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Topic: Assess rooftop solar installation trends in Northstar.",
+        "node": "planner",
+        "turn": 0,
+        "tokens": 16
+      },
+      {
+        "role": "assistant",
+        "content": "plan: What is the current scale and historical growth trajectory of rooftop solar installations in Northstar (installed capacity, number of systems, adoption rates) over the past 5-10 years, and what policy, market, and demographic drivers explain this trend | How do rooftop solar installation trends vary across key segments in Northstar — residential vs. commercial vs. industrial customers, system sizes, ownership/financing models (purchase, lease, PPA), and geographic sub-regions — and which segments are accelerating or lagging | How have the costs of rooftop solar in Northstar evolved (installed cost per watt, incentives, net metering terms, payback periods), and how do they compare with grid electricity prices and alternative energy options | What are the reliability and grid-integration implications of rising rooftop solar penetration in Northstar, including impacts on grid stability, peak demand, storage pairing, and system performance or degradation over time",
+        "node": "planner",
+        "turn": 0,
+        "tokens": 245
+      },
+      {
+        "role": "system",
+        "content": "You are the supervisor of a research-memo team. You may ONLY choose one of the three handoff tools; you cannot call MCP, corpus, file or provider tools. The deterministic policy validates your choice. Call the handoff tool that best matches the current state.",
+        "node": "supervisor",
+        "turn": 1,
+        "tokens": 65
+      },
+      {
+        "role": "user",
+        "content": "{\"compaction_count\": 0, \"has_draft\": false, \"rejections\": 0, \"research_attempts\": 0, \"review_decision\": null, \"snippets_count\": 0, \"status\": \"in_progress\", \"topic\": \"Assess rooftop solar installation trends in Northstar.\", \"turn_count\": 1}",
+        "node": "supervisor",
+        "turn": 1,
+        "tokens": 60
+      },
+      {
+        "role": "assistant",
+        "content": "routing decision: researcher (no evidence gathered yet); model proposal: researcher",
+        "node": "supervisor",
+        "turn": 1,
+        "tokens": 21
+      },
+      {
+        "role": "tool",
+        "content": "{\"queries\": [\"rooftop solar installation trends in Northstar\", \"rooftop solar installation trends\", \"rooftop solar capacity megawatts\"], \"merged_evidence\": [{\"source\": \"P01\", \"text\": \"In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024. Installations are measured as new capacity, not electricity generated.\"}, {\"source\": \"P02\", \"text\": \"Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025. Commercial installations increased from 60 to 65 megawatts over the same period.\"}, {\"source\": \"P03\", \"text\": \"The fictional firm Solara sold 4,000 home battery units in Northstar in 2025, compared with 3,000 in 2024. Its sales count does not represent the entire market.\"}, {\"source\": \"P07\", \"text\": \"In the fictional Northstar online grocery survey, 600 of 1,000 respondents bought groceries online in 2025, compared with 520 of 1,000 in 2024. The survey reports respondents, not transaction volumes.\"}, {\"source\": \"P11\", \"text\": \"Northstar's fictional public transport operator added 50 electric buses in 2025, bringing its electric fleet to 150 buses. Its total fleet consisted of 600 buses at year end.\"}, {\"source\": \"P01\", \"text\": \"In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024. Installations are measured as new capacity, not electricity generated.\"}, {\"source\": \"P02\", \"text\": \"Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025. Commercial installations increased from 60 to 65 megawatts over the same period.\"}, {\"source\": \"P01\", \"text\": \"In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024. Installations are measured as new capacity, not electricity generated.\"}, {\"source\": \"P02\", \"text\": \"Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025. Commercial installations increased from 60 to 65 megawatts over the same period.\"}], \"selected\": [{\"text\": \"In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024.\", \"source\": \"P01\"}, {\"text\": \"Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025.\", \"source\": \"P02\"}, {\"text\": \"Installations are measured as new capacity, not electricity generated.\", \"source\": \"P01\"}, {\"text\": \"Commercial installations increased from 60 to 65 megawatts over the same period.\", \"source\": \"P02\"}]}",
+        "node": "researcher",
+        "turn": 1,
+        "tokens": 649
+      },
+      {
+        "role": "system",
+        "content": "You are the supervisor of a research-memo team. You may ONLY choose one of the three handoff tools; you cannot call MCP, corpus, file or provider tools. The deterministic policy validates your choice. Call the handoff tool that best matches the current state.",
+        "node": "supervisor",
+        "turn": 2,
+        "tokens": 65
+      },
+      {
+        "role": "user",
+        "content": "{\"compaction_count\": 0, \"has_draft\": false, \"rejections\": 0, \"research_attempts\": 1, \"review_decision\": null, \"snippets_count\": 4, \"status\": \"in_progress\", \"topic\": \"Assess rooftop solar installation trends in Northstar.\", \"turn_count\": 2}",
+        "node": "supervisor",
+        "turn": 2,
+        "tokens": 60
+      },
+      {
+        "role": "assistant",
+        "content": "routing decision: writer (no draft yet); model proposal: writer",
+        "node": "supervisor",
+        "turn": 2,
+        "tokens": 16
+      }
+    ],
+    "rejections": 0,
+    "research_attempts": 1,
+    "mcp_calls": 3,
+    "total_tokens": 1502,
+    "usage_complete": true,
+    "per_call_usage": [
+      {
+        "node": "planner",
+        "model": "LongCat-2.5",
+        "response_id": "4c157d7e886f42d2b3a65cd87a87bf21",
+        "usage": {
+          "completion_tokens": 577,
+          "prompt_tokens": 78,
+          "total_tokens": 655,
+          "completion_tokens_details": {
+            "reasoning_tokens": 378
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "supervisor",
+        "model": "LongCat-2.5",
+        "response_id": "c8a76b8acc484b319564e4d3fab2bca3",
+        "usage": {
+          "completion_tokens": 67,
+          "prompt_tokens": 339,
+          "total_tokens": 406,
+          "completion_tokens_details": {
+            "reasoning_tokens": 54
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "supervisor",
+        "model": "LongCat-2.5",
+        "response_id": "efcab8a8b1b14c86a97150ec9893f21f",
+        "usage": {
+          "completion_tokens": 102,
+          "prompt_tokens": 339,
+          "total_tokens": 441,
+          "completion_tokens_details": {
+            "reasoning_tokens": 91
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      }
+    ],
+    "compaction_count": 0,
+    "last_compacted_message_count": 0,
+    "pending_role": "writer",
+    "status_reason": "",
+    "model": "LongCat-2.5",
+    "reviewer_model": "laya",
+    "review_mode": "single",
+    "votes": [],
+    "plan": [
+      "What is the current scale and historical growth trajectory of rooftop solar installations in Northstar (installed capacity, number of systems, adoption rates) over the past 5-10 years, and what policy, market, and demographic drivers explain this trend",
+      "How do rooftop solar installation trends vary across key segments in Northstar — residential vs. commercial vs. industrial customers, system sizes, ownership/financing models (purchase, lease, PPA), and geographic sub-regions — and which segments are accelerating or lagging",
+      "How have the costs of rooftop solar in Northstar evolved (installed cost per watt, incentives, net metering terms, payback periods), and how do they compare with grid electricity prices and alternative energy options",
+      "What are the reliability and grid-integration implications of rising rooftop solar penetration in Northstar, including impacts on grid stability, peak demand, storage pairing, and system performance or degradation over time"
+    ],
+    "planner_mode": true
+  }
+}

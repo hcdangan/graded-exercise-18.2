@@ -110,7 +110,16 @@ error-amplification discussion. Per-topic evidence: `traces/run-T0*.jsonl`,
 
 | topic | team status | turns | rejections | mcp_calls | tokens | baseline status |
 |---|---|---|---|---|---|---|
-| T01–T05 | see `results/evaluation.json` | | | | | |
+| T01 | completed | 4 | 0 | 3 | 7,604 | completed (auto pass) |
+| T02 | completed | 4 | 0 | 3 | 8,021 | completed, length fail (385 words) |
+| T03 | completed | 4 | 0 | 3 | 8,573 | completed (auto pass) |
+| T04 | completed | 8 | 2 | 3 | 32,201 | completed, length fail (391 words) |
+| T05 | completed | 4 | 0 | 3 | 8,887 | completed (auto pass) |
+
+Execution failures: baseline 0/5, team 0/5 → error amplification undefined (0/0);
+both counts are reported in `results/comparison.md`. Counting the evaluator's automatic
+length/citation checks, baseline fails 2/5 and the team 0/5. Stretch-mode costs are
+reported separately in `results/comparison.md`.
 
 Manual rubric review: pending / recorded in `results/manual_review.md` (reviewer: the
 learner; `rubric_pass` is only set there, never in the harness file).
