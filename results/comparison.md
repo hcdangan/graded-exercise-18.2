@@ -37,6 +37,14 @@ Caveat on the single baseline error: `evaluate.py` deliberately records only the
 class, so the exact provider/network cause behind `TimeoutError` is not captured. The run
 is reported honestly rather than retried inside the harness.
 
+Follow-up diagnosis (2026-12-07, outside the harness): an isolated call to
+`baseline.run_topic('Assess SwiftCart delivery growth, reliability and costs.', 'T03')`
+completed successfully in **43.7 s** (`status=completed`, 271 words, 3,637 tokens). This
+indicates the recorded `TimeoutError` was transient provider latency rather than a
+deterministic failure of that topic; it also shows the call can take a large fraction of
+baseline's 120 s timeout, which matters because `baseline.py` has no retry/backoff. The
+harness output in `results/evaluation.json` is left unchanged.
+
 ## Tokens and cost
 
 | system | tokens (provider-reported) |
