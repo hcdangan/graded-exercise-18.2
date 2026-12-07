@@ -1,25 +1,30 @@
-# baseline T03 — status: completed
+RESEARCH MEMO
 
-word_count=291 length_pass=True citations=True invalid=[]
+Subject: SwiftCart — Delivery Growth, Reliability and Costs (2024–2025)
 
-MEMORANDUM
+Overview
+SwiftCart's delivery volume grew from 800,000 in 2024 to 1,000,000 in 2025, a 25% increase [P05]. Over the same period, its on-time delivery rate improved from 90% to 92% [P05], while average cost per delivery rose from 5.00 to 5.40 credits, an 8% increase attributed to higher fuel and labour costs [P06].
 
-To: Strategy and Operations Leadership
-From: Market Research
-Subject: Assessment of SwiftCart — Delivery Growth, Reliability and Costs
+Growth assessment
+The 25% volume increase indicates strong demand capture. Market context is consistent with this trend: online grocery purchasing in the Northstar survey rose from 520 to 600 respondents per 1,000 between 2024 and 2025 [P07]. However, the survey measures respondents, not transaction volumes, so it cannot be used to size SwiftCart's actual market or market share [P07].
 
-Growth. SwiftCart completed 1.0 million deliveries in 2025, up from 800,000 in 2024 — a 25% year-on-year increase in completed volume [P05].
+Reliability assessment
+The two-percentage-point on-time improvement suggests operational performance kept pace with volume growth. This matters commercially: 360 of 600 online grocery buyers in the 2025 survey valued delivery reliability most [P08]. Note that the survey did not ask respondents to rank every purchasing factor, so reliability's importance relative to price or speed is unclear [P08].
 
-Reliability. The on-time delivery rate improved from 90% to 92% over the same period [P05]. This matters commercially: in the Northstar online grocery survey, 360 of 600 online buyers (60%) valued delivery reliability most [P08]. Demand conditions also expanded, with online grocery buyers rising from 520 to 600 per 1,000 respondents between 2024 and 2025 [P07].
+Cost assessment
+The 0.40-credit per-delivery increase implies total delivery costs of approximately 5.40 million credits in 2025 versus 4.00 million credits in 2024 (calculated from [P05][P06]). Cost growth (8%) remained well below volume growth (25%), indicating favourable aggregate operating leverage. However, no pricing, revenue or margin data are available, so profitability cannot be assessed.
 
-Costs. Average cost per delivery rose from 5.00 to 5.40 credits (+8%), attributed by the company to higher fuel and labour costs [P06]. Unit costs grew more slowly than volume (+8% versus +25%), which may indicate operating leverage, though the corpus contains no revenue or margin data to confirm this.
+Data limitations
+- Only two years of data are available; no longer-term trend can be established.
+- No breakdown by region, service tier or customer segment is provided.
+- Cost figures cite fuel and labour drivers only; other cost components are not described [P06].
+- Survey evidence reflects the online grocery market generally, not SwiftCart's customers specifically [P07][P08].
 
-Assessment. SwiftCart combined strong volume growth with a modest reliability gain, but rising unit costs could pressure margins if pricing cannot be adjusted.
-
-Data limitations. (1) SwiftCart's figures appear company-reported, with no independent verification in the corpus. (2) Cost data are averages only; no fixed/variable breakdown, revenue, or profitability is provided. (3) The grocery survey reports respondents, not transaction volumes, so it cannot size SwiftCart's actual market [P07]. (4) The survey did not ask respondents to rank every purchasing factor, so reliability's stated importance may be overstated [P08]. (5) No competitor or market-wide delivery data are available, so SwiftCart's growth cannot be benchmarked against the market.
+Conclusion
+SwiftCart combined strong volume growth and improved reliability with modest unit-cost inflation during a period of rising fuel and labour costs. The available evidence is directionally positive but insufficient to judge profitability, market share or future sustainability.
 
 Sources:
 [P05] SwiftCart delivery volumes and on-time rates, 2024–2025.
-[P06] SwiftCart average cost per delivery and cited cost drivers.
-[P07] Northstar online grocery survey, respondent counts.
-[P08] Northstar online grocery survey, reliability preference.
+[P06] SwiftCart average cost per delivery and cited cost drivers, 2024–2025.
+[P07] Northstar online grocery survey, respondent counts, 2024–2025.
+[P08] Northstar online grocery survey, reliability preference among online buyers, 2025.

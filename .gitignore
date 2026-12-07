@@ -138,3 +138,6 @@ Multi-Agent Research Memo Generator Graded Mini-Project_18.2.pdf
 # Left un-ignored on purpose: the brief treats these as evidence to submit.
 # results/
 
+# Personal study notes (learner-private, not part of the submission)
+personal_notes.md
+

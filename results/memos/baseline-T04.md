@@ -1,23 +1,18 @@
-# baseline T04 — status: completed
-
-word_count=391 length_pass=False citations=True invalid=[]
-
 MEMORANDUM
-
 Re: Online Grocery Adoption and Delivery Reliability in Northstar
 
-Adoption. Northstar's online grocery adoption increased in 2025. In the regional online grocery survey, 600 of 1,000 respondents reported buying groceries online in 2025, up from 520 of 1,000 in 2024 — an 8 percentage-point rise [P07]. The survey counts respondents, not transaction volumes, so it measures self-reported participation rather than purchase frequency, order sizes, or market revenue [P07].
+Adoption. Online grocery adoption in Northstar increased between 2024 and 2025. The regional survey found that 600 of 1,000 respondents bought groceries online in 2025, up from 520 of 1,000 in 2024, equivalent to 52% and 60% of respondents respectively [P07]. Because the survey reports respondents rather than transaction volumes, it captures participation, not order frequency or sales value [P07].
 
-Reliability as a priority. Among the 600 online buyers surveyed in 2025, 360 (60%) said they valued delivery reliability most [P08]. This indicates reliability is a leading consideration for a majority of online shoppers. However, the survey did not ask respondents to rank every purchasing factor, so the result cannot establish how reliability compares with price, product range, or other criteria on a common ranking scale [P08].
+Delivery reliability and cost. Delivery performance improved alongside volume growth. SwiftCart completed 1 million deliveries in 2025, up from 800,000 in 2024 (a 25% increase), while its on-time delivery rate rose from 90% to 92% [P05]. However, average cost per delivery increased from 5.00 to 5.40 credits, attributed in its annual report to higher fuel and labour costs [P06]. Rising unit costs may pressure carrier margins or consumer prices even as service quality improves.
 
-Delivery performance. The only delivery-side evidence in the corpus comes from SwiftCart, a delivery company. SwiftCart completed 1 million deliveries in 2025, up from 800,000 in 2024, while its on-time rate improved from 90% to 92% [P05]. This suggests reliability improved even as volume grew. SwiftCart's deliveries are not broken down by category, however, so grocery-specific reliability cannot be confirmed [P05]. Separately, its average cost per delivery rose from 5.00 to 5.40 credits, which the company attributed to higher fuel and labour costs [P06]; sustained cost increases could affect service pricing.
+Consumer priorities. Reliability appears to be a leading consumer priority: 360 of 600 online buyers in the 2025 survey valued delivery reliability most, or 60% of online buyers [P08]. This is consistent with adoption growth, but the survey did not ask respondents to rank every purchasing factor, so reliability's relative importance cannot be fully isolated [P08].
 
-Limitations. The evidence base is narrow: adoption data cover respondents only [P07]; reliability importance is not ranked against all factors [P08]; SwiftCart figures are company-wide, not grocery-specific, and cover only one carrier [P05][P06]. No grocery retailer reliability or satisfaction data appears in the corpus.
+Limitations. SwiftCart is a single carrier and may not represent the broader delivery market [P05][P06]. The grocery survey is limited to 1,000 respondents and measures participation, not sales [P07]. All figures are fictional, and the corpus does not support causal claims linking reliability to adoption.
 
-Assessment. Online grocery adoption is rising, reliability matters to most online buyers, and available delivery performance improved modestly, but cost pressures and data gaps warrant caution before drawing firm conclusions.
+Conclusion. The corpus indicates rising online grocery adoption and modestly improving on-time delivery in Northstar, with delivery reliability a leading consumer priority amid growing delivery costs.
 
-Footnotes
-[P05] SwiftCart (fictional): 1,000,000 deliveries in 2025 vs. 800,000 in 2024; on-time rate 92% vs. 90%.
-[P06] SwiftCart average cost per delivery: 5.40 credits in 2025 vs. 5.00 in 2024; higher fuel and labour costs cited.
-[P07] Fictional Northstar online grocery survey: 600/1,000 respondents bought online in 2025 vs. 520/1,000 in 2024; respondents, not transactions.
-[P08] 2025 survey: 360 of 600 online buyers valued delivery reliability most; no full ranking of all purchasing factors collected.
+Footnote list:
+[P05] SwiftCart delivery volumes and on-time rates, 2024-2025 (fictional).
+[P06] SwiftCart average cost per delivery and cited cost drivers, 2024-2025 (fictional).
+[P07] Northstar online grocery survey respondent counts, 2024-2025 (fictional).
+[P08] Northstar online grocery survey, reliability preference among online buyers, 2025 (fictional).

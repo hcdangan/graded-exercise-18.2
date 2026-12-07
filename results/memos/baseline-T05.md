@@ -1,30 +1,28 @@
-# baseline T05 — status: completed
-
-word_count=279 length_pass=True citations=True invalid=[]
-
 MEMORANDUM
 
-Subject: Assessment of CareBridge remote consultations and patient satisfaction
+Re: CareBridge Remote Consultations and Patient Satisfaction — Assessment
 
-Overview
-CareBridge conducted 24,000 remote consultations in 2025, up from 20,000 in 2024, a 20% increase in volume [P09]. Remote consultations represented 30% of all consultations in 2025 [P09]; if the corpus figures are consistent, this implies a total of roughly 80,000 consultations (derived calculation, not a reported figure).
+Purpose
+This memo assesses CareBridge's remote consultation volumes and patient satisfaction using the available research corpus. Only two sources address CareBridge directly [P09][P10].
 
-Patient satisfaction
-Reported patient satisfaction with remote consultations rose from 78% in 2024 to 80% in 2025 [P10]. The two-percentage-point gain coincided with the 20% volume expansion, which suggests satisfaction held broadly steady while adoption scaled [P09][P10].
+Key Findings
+Volume and adoption. CareBridge conducted 24,000 remote consultations in 2025, up from 20,000 in 2024, a 20% increase [P09]. Remote consultations represented 30% of total consultations in 2025 [P09]. If that 30% share is applied to the 2025 remote volume, total consultations would be approximately 80,000 (derived, not reported); the corresponding 2024 share is not available, so the trend in share cannot be established.
+
+Patient satisfaction. CareBridge's patient survey recorded 80% satisfaction with remote consultations in 2025, versus 78% in 2024 — a two-percentage-point improvement [P10]. Because the surveys used different respondents each year, the change cannot be attributed to the same patients' evolving views [P10].
 
 Interpretation
-The available evidence is directionally positive: faster uptake alongside a slight improvement in satisfaction. However, the corpus does not explain why satisfaction rose, nor does it link satisfaction to clinical quality or outcomes, so the assessment must remain descriptive.
+The parallel rise in volume and satisfaction suggests that rapid adoption was not accompanied by declining reported satisfaction. However, the modest two-point gain is of uncertain practical significance, and without an in-person satisfaction benchmark, it is unclear whether remote care is perceived as better, worse, or comparable to face-to-face visits.
 
-Limitations
-- The satisfaction surveys used different respondents in each year [P10], so the comparison is cross-sectional, not a panel tracking the same patients.
-- Survey sample sizes, margins of error, and methodology are not reported [P10]; the statistical significance of the two-point change cannot be evaluated.
-- No 2024 remote-consultation share is given [P09], so the trend in remote care mix cannot be established.
-- No in-person satisfaction benchmark appears in the corpus, so relative performance is unknown.
-- All figures are fictional and cover a single provider, limiting generalizability [P09][P10].
+Data Limitations
+- All figures are fictional and limited to CareBridge; no regional or national comparators exist in the corpus.
+- The survey's methodology — sample size, margin of error, response rate, and how "satisfaction" was defined — is not reported [P10].
+- No segmentation by patient demographics, condition, or consultation type is available.
+- The 2024 remote-consultation share and total volume are absent, limiting trend analysis [P09].
+- No clinical outcome or cost data are provided.
 
 Conclusion
-Within the corpus, CareBridge shows growing remote consultation use with a modest year-over-year satisfaction gain. The signal is favorable but thin; claims about causation, significance, or quality superiority would require data outside this corpus.
+Available evidence indicates growing remote consultation uptake alongside slightly higher reported satisfaction, but methodological transparency and benchmark data are needed before drawing firm conclusions or making scaling decisions.
 
-Footnote list
-[P09] Fictional CareBridge consultation volumes, 2024-2025.
-[P10] Fictional CareBridge patient satisfaction survey results, 2024-2025.
+Footnotes
+[P09] Fictional CareBridge consultation volumes and remote share, 2024–2025.
+[P10] Fictional CareBridge patient satisfaction survey, 2024–2025.

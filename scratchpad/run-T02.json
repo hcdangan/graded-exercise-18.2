@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T02",
-  "updated_at": "2026-12-01T05:47:43Z",
+  "updated_at": "2026-12-07T07:16:07Z",
   "status": "completed",
   "state": {
     "topic": "Assess Solara home battery sales and pricing trends.",
@@ -25,16 +25,16 @@
     ],
     "draft_memo": {
       "title": "Solara Home Battery Sales and Pricing Trends",
-      "body": "Solara’s Northstar home battery business grew in volume during 2025 while its average installed price declined. The firm sold 4,000 units in 2025, up from 3,000 units in 2024, an increase of 1,000 units or about 33.3% [P03]. Over the same period, the average installed price fell from 8,000 credits to 7,600 credits, a reduction of 400 credits or 5.0% [P04]. Together, the two measures indicate higher unit adoption alongside lower average transaction pricing; the evidence does not provide revenue, margin, subsidy, product-mix, or customer-segment detail, so it cannot show whether the lower price offset volume growth or how profitable the additional units were [P03][P04]. The changes are directional and firm-specific; they do not identify whether price influenced volume, whether inventory or installation capacity constrained sales, or whether promotions drove the mix [P03][P04].\n\nThe reading should stay narrow. Solara’s sales count does not represent the entire market [P03], so the data describe one firm’s Northstar volumes rather than overall category demand, competitor share, or market-wide pricing. Likewise, the stated prices exclude maintenance [P04], meaning they are not full cost-of-ownership figures and may understate the total amount paid over the life of the system. The year labels and credit-denominated prices are limited to the supplied figures; no regional breakdown beyond Northstar, order timing, backlog, returns, or post-installation service costs are provided. On the available evidence, the balanced conclusion is that Solara sold more home batteries in 2025 than in 2024 and received a lower average installed price per unit, but the record is insufficient to judge market size, competitive position, or complete economics.",
+      "body": "Solara’s Northstar home battery business grew in 2025 [P03], but the available evidence supports only a narrow read on company-level volume and installed pricing rather than total market conditions. The firm sold 4,000 home battery units in Northstar in 2025, compared with 3,000 in 2024, an increase of 1,000 units, or about 33.3 percent [P03]. Because the reported sales count does not represent the entire market [P03], this growth should not be read as market share, category expansion, or competitor performance; it measures Solara’s own counted units only.\n\nOn price, Solara reduced the average installed price of its home battery from 8,000 credits in 2024 to 7,600 credits in 2025 [P04]. That is a decline of 400 credits, or 5 percent, using the supplied averages [P04]. The price figures exclude maintenance [P04], so they do not capture total cost of ownership, service contracts, financing, incentives, or installation variations beyond the stated installed basis. The combined pattern is higher unit volume alongside a lower average installed price [P03][P04], consistent with either stronger demand at a reduced price point or a change in product mix, promotion, customer mix, or discounting; the snippets do not identify the cause.\n\nLimitations are material. The evidence covers company-level unit counts and average installed prices for one fictional firm in one region across two years [P03][P04]. No data are provided on revenue, margins, backlog, cancellations, competitors, market size, seasonality, battery capacity, warranty, or maintenance costs. The 2024-to-2025 comparison is also short, so it should not be extrapolated into a long-run trend. A reasonable conclusion is that Solara sold more batteries while lowering its stated average installed price in Northstar [P03][P04]; broader market claims would require additional evidence.",
       "footnotes": [
-        "[P03] Solara unit-sales figures for Northstar: 3,000 in 2024 and 4,000 in 2025; the count is not the entire market.",
-        "[P04] Average installed prices, excluding maintenance: 8,000 credits in 2024 and 7,600 credits in 2025."
+        "[P03] note: Solara sold 4,000 units in Northstar in 2025 versus 3,000 in 2024; this count does not represent the entire market.",
+        "[P04] note: average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025; prices exclude maintenance."
       ]
     },
     "review_verdict": {
       "decision": "accept",
       "reasons": [
-        "deterministic rubric checks passed; both System One reviewers voted accept"
+        "System One reviewer unavailable; deterministic rubric checks only"
       ]
     },
     "turn_count": 4,
@@ -107,10 +107,10 @@
       },
       {
         "role": "assistant",
-        "content": "Solara Home Battery Sales and Pricing Trends\n\nSolara’s Northstar home battery business grew in volume during 2025 while its average installed price declined. The firm sold 4,000 units in 2025, up from 3,000 units in 2024, an increase of 1,000 units or about 33.3% [P03]. Over the same period, the average installed price fell from 8,000 credits to 7,600 credits, a reduction of 400 credits or 5.0% [P04]. Together, the two measures indicate higher unit adoption alongside lower average transaction pricing; the evidence does not provide revenue, margin, subsidy, product-mix, or customer-segment detail, so it cannot show whether the lower price offset volume growth or how profitable the additional units were [P03][P04]. The changes are directional and firm-specific; they do not identify whether price influenced volume, whether inventory or installation capacity constrained sales, or whether promotions drove the mix [P03][P04].\n\nThe reading should stay narrow. Solara’s sales count does not represent the entire market [P03], so the data describe one firm’s Northstar volumes rather than overall category demand, competitor share, or market-wide pricing. Likewise, the stated prices exclude maintenance [P04], meaning they are not full cost-of-ownership figures and may understate the total amount paid over the life of the system. The year labels and credit-denominated prices are limited to the supplied figures; no regional breakdown beyond Northstar, order timing, backlog, returns, or post-installation service costs are provided. On the available evidence, the balanced conclusion is that Solara sold more home batteries in 2025 than in 2024 and received a lower average installed price per unit, but the record is insufficient to judge market size, competitive position, or complete economics.\n\nFootnotes:\n[P03] Solara unit-sales figures for Northstar: 3,000 in 2024 and 4,000 in 2025; the count is not the entire market.\n[P04] Average installed prices, excluding maintenance: 8,000 credits in 2024 and 7,600 credits in 2025.",
+        "content": "Solara Home Battery Sales and Pricing Trends\n\nSolara’s Northstar home battery business grew in 2025 [P03], but the available evidence supports only a narrow read on company-level volume and installed pricing rather than total market conditions. The firm sold 4,000 home battery units in Northstar in 2025, compared with 3,000 in 2024, an increase of 1,000 units, or about 33.3 percent [P03]. Because the reported sales count does not represent the entire market [P03], this growth should not be read as market share, category expansion, or competitor performance; it measures Solara’s own counted units only.\n\nOn price, Solara reduced the average installed price of its home battery from 8,000 credits in 2024 to 7,600 credits in 2025 [P04]. That is a decline of 400 credits, or 5 percent, using the supplied averages [P04]. The price figures exclude maintenance [P04], so they do not capture total cost of ownership, service contracts, financing, incentives, or installation variations beyond the stated installed basis. The combined pattern is higher unit volume alongside a lower average installed price [P03][P04], consistent with either stronger demand at a reduced price point or a change in product mix, promotion, customer mix, or discounting; the snippets do not identify the cause.\n\nLimitations are material. The evidence covers company-level unit counts and average installed prices for one fictional firm in one region across two years [P03][P04]. No data are provided on revenue, margins, backlog, cancellations, competitors, market size, seasonality, battery capacity, warranty, or maintenance costs. The 2024-to-2025 comparison is also short, so it should not be extrapolated into a long-run trend. A reasonable conclusion is that Solara sold more batteries while lowering its stated average installed price in Northstar [P03][P04]; broader market claims would require additional evidence.\n\nFootnotes:\n[P03] note: Solara sold 4,000 units in Northstar in 2025 versus 3,000 in 2024; this count does not represent the entire market.\n[P04] note: average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025; prices exclude maintenance.",
         "node": "writer",
         "turn": 2,
-        "tokens": 510
+        "tokens": 542
       },
       {
         "role": "system",
@@ -135,17 +135,17 @@
       },
       {
         "role": "user",
-        "content": "review inputs: memo 321 rendered words in 2 System One chunks; static rubric: 5 rules",
+        "content": "review inputs: memo 344 rendered words in 2 System One chunks; static rubric: 5 rules",
         "node": "reviewer",
         "turn": 3,
         "tokens": 22
       },
       {
         "role": "assistant",
-        "content": "review verdict: accept; reasons: deterministic rubric checks passed; both System One reviewers voted accept",
+        "content": "review verdict: accept; reasons: System One reviewer unavailable; deterministic rubric checks only",
         "node": "reviewer",
         "turn": 3,
-        "tokens": 27
+        "tokens": 25
       },
       {
         "role": "assistant",
@@ -158,19 +158,19 @@
     "rejections": 0,
     "research_attempts": 1,
     "mcp_calls": 3,
-    "total_tokens": 13439,
+    "total_tokens": 9311,
     "usage_complete": true,
     "per_call_usage": [
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "340837aaa356425a83b47fe1f7153e44",
+        "response_id": "6a323ccccd2b4e3c923ed21c06b5c24b",
         "usage": {
-          "completion_tokens": 43,
+          "completion_tokens": 44,
           "prompt_tokens": 340,
-          "total_tokens": 383,
+          "total_tokens": 384,
           "completion_tokens_details": {
-            "reasoning_tokens": 30
+            "reasoning_tokens": 31
           },
           "prompt_tokens_details": {
             "cached_tokens": 256,
@@ -185,16 +185,16 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "feaa5dcd38714e42b67a474711e68eca",
+        "response_id": "199f33f226494800a7a776e65ac471ff",
         "usage": {
-          "completion_tokens": 120,
+          "completion_tokens": 294,
           "prompt_tokens": 340,
-          "total_tokens": 460,
+          "total_tokens": 634,
           "completion_tokens_details": {
-            "reasoning_tokens": 109
+            "reasoning_tokens": 283
           },
           "prompt_tokens_details": {
-            "cached_tokens": 256,
+            "cached_tokens": 0,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -206,16 +206,16 @@
       {
         "node": "writer",
         "model": "LongCat-2.5",
-        "response_id": "557d6bdc-4b0f-4990-acf3-a5a9fd6874a4",
+        "response_id": "ff14f88f-d7c4-4323-aeca-8e0944742a21",
         "usage": {
-          "completion_tokens": 6412,
+          "completion_tokens": 7551,
           "prompt_tokens": 324,
-          "total_tokens": 6736,
+          "total_tokens": 7875,
           "completion_tokens_details": {
-            "reasoning_tokens": 5887
+            "reasoning_tokens": 6985
           },
           "prompt_tokens_details": {
-            "cached_tokens": 256,
+            "cached_tokens": 0,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -227,42 +227,22 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "9aaabd154f6a437a8e954c168d69d053",
+        "response_id": "584f2ef6fe6b4c1980e70e02257bd461",
         "usage": {
-          "completion_tokens": 330,
+          "completion_tokens": 78,
           "prompt_tokens": 340,
-          "total_tokens": 670,
+          "total_tokens": 418,
           "completion_tokens_details": {
-            "reasoning_tokens": 318
+            "reasoning_tokens": 66
           },
           "prompt_tokens_details": {
-            "cached_tokens": 256,
+            "cached_tokens": 0,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
             "text_tokens": 0,
             "cache_write_tokens": 0
           }
-        }
-      },
-      {
-        "node": "reviewer",
-        "model": "laya",
-        "source": "system_one",
-        "usage": {
-          "input_tokens": 2640,
-          "output_tokens": 0,
-          "total_tokens": 2640
-        }
-      },
-      {
-        "node": "reviewer",
-        "model": "laya",
-        "source": "system_one",
-        "usage": {
-          "input_tokens": 2550,
-          "output_tokens": 0,
-          "total_tokens": 2550
         }
       }
     ],
@@ -272,109 +252,16 @@
     "status_reason": "reviewer accepted the memo",
     "model": "LongCat-2.5",
     "reviewer_model": "laya",
-    "review_mode": "vote",
+    "review_mode": "single",
     "votes": [
       {
         "variant": 0,
-        "model": "laya",
-        "decision": "accept",
-        "confidence": 0.0818,
+        "model": null,
+        "decision": null,
+        "confidence": null,
         "reasons": [],
-        "error": null,
-        "chunks": 2,
-        "usage": {
-          "input_tokens": 2640,
-          "output_tokens": 0
-        },
-        "answers": {
-          "verdict": {
-            "type": "choice",
-            "confidence": 0.0857,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "accept",
-            "probabilities": {
-              "accept": 0.6706,
-              "revise": 0.3294
-            }
-          },
-          "citation_coverage": {
-            "type": "choice",
-            "confidence": 0.0548,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "complete",
-            "probabilities": {
-              "complete": 0.6369,
-              "incomplete": 0.3631
-            }
-          },
-          "tone_structure": {
-            "type": "choice",
-            "confidence": 0.0097,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "acceptable",
-            "probabilities": {
-              "acceptable": 0.5579,
-              "needs_work": 0.4421
-            }
-          }
-        }
-      },
-      {
-        "variant": 1,
-        "model": "laya",
-        "decision": "accept",
-        "confidence": 0.2417,
-        "reasons": [],
-        "error": null,
-        "chunks": 2,
-        "usage": {
-          "input_tokens": 2550,
-          "output_tokens": 0
-        },
-        "answers": {
-          "verdict": {
-            "type": "choice",
-            "confidence": 0.1792,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "accept",
-            "probabilities": {
-              "accept": 0.7439,
-              "revise": 0.2561
-            }
-          },
-          "citation_coverage": {
-            "type": "choice",
-            "confidence": 0.1036,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "complete",
-            "probabilities": {
-              "complete": 0.6872,
-              "incomplete": 0.3128
-            }
-          },
-          "tone_structure": {
-            "type": "choice",
-            "confidence": 0.0418,
-            "action": {
-              "act_probability": 1.0
-            },
-            "choice": "acceptable",
-            "probabilities": {
-              "acceptable": 0.6198,
-              "needs_work": 0.3802
-            }
-          }
-        }
+        "error": "ProviderError",
+        "chunks": 2
       }
     ],
     "plan": [],

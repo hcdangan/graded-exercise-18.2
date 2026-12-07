@@ -57,9 +57,15 @@ anything else raises a clear configuration error listing valid ids.
 ## Run
 
 ```bash
+python run_eval.py --output results/evaluation.json      # recommended: auto-loads .env first
 python evaluate.py --output results/evaluation.json      # baseline + team, all five topics
 python -c "import json,team; print(json.dumps(team.run_topic('Assess Solara home battery sales and pricing trends.','T02'), indent=2))"
 ```
+
+`run_eval.py` applies the sectioned `.env` to the process environment before invoking
+the harness (explicitly exported values win), so you need not export credentials by
+hand; use it when the shell does not already provide `MODEL_API_KEY`/`MODEL_BASE_URL`/
+`MODEL_NAME`.
 
 Default-off stretch flags: `TEAM_REVIEW_MODE=vote`, `TEAM_PLANNER=1`,
 `EXTRA_CORPUS_DIR=<folder>`. See `STRETCH.md`.
@@ -110,16 +116,17 @@ error-amplification discussion. Per-topic evidence: `traces/run-T0*.jsonl`,
 
 | topic | team status | turns | rejections | mcp_calls | tokens | baseline status |
 |---|---|---|---|---|---|---|
-| T01 | completed | 4 | 0 | 3 | 7,604 | completed (auto pass) |
-| T02 | completed | 4 | 0 | 3 | 8,021 | completed, length fail (385 words) |
-| T03 | completed | 4 | 0 | 3 | 8,573 | completed (auto pass) |
-| T04 | completed | 8 | 2 | 3 | 32,201 | completed, length fail (391 words) |
-| T05 | completed | 4 | 0 | 3 | 8,887 | completed (auto pass) |
+| T01 | completed | 4 | 0 | 3 | 7,765 | completed (auto pass) |
+| T02 | completed | 4 | 0 | 3 | 9,311 | completed (auto pass) |
+| T03 | completed | 4 | 0 | 3 | 12,486 | completed, length fail (378 words) |
+| T04 | completed | 8 | 2 | 3 | 31,484 | completed (auto pass) |
+| T05 | completed | 4 | 0 | 3 | 8,724 | completed (auto pass) |
 
 Execution failures: baseline 0/5, team 0/5 → error amplification undefined (0/0);
 both counts are reported in `results/comparison.md`. Counting the evaluator's automatic
-length/citation checks, baseline fails 2/5 and the team 0/5. Stretch-mode costs are
-reported separately in `results/comparison.md`.
+length/citation checks, baseline fails 1/5 (T03 length) and the team 0/5. Token totals:
+baseline ≈16.8k vs team ≈69.8k (team makes several calls per topic; fairness caveat in
+`results/comparison.md`). Stretch-mode costs are reported separately there.
 
 Manual rubric review: pending / recorded in `results/manual_review.md` (reviewer: the
 learner; `rubric_pass` is only set there, never in the harness file).
@@ -128,6 +135,9 @@ learner; `rubric_pass` is only set there, never in the harness file).
 
 * The reviewer checks rubric surface (length, citation form/coverage, tone); it cannot
   verify factual support — that requires the manual review.
+* On the 2026-12-07 run System One/Laya was unreachable for T01 and T02, so those memos
+  were accepted on deterministic checks only (`votes[].error` and traces record this);
+  reviewer-model claims therefore rest on three topics.
 * Compaction triggers only above an estimated 8,000 message tokens; short seed runs
   may stay below it. `tests/test_memory.py::test_synthetic_over_8000_fires_once_and_logs_trace`
   proves the mechanism deterministically; seed-run truth is reported, not claimed.

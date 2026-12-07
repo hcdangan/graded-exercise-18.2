@@ -1,39 +1,21 @@
-# baseline T02 — status: completed
-
-word_count=385 length_pass=False citations=True invalid=[]
-
-RESEARCH MEMO
+MEMORANDUM
 
 To: Market Intelligence Team
 From: Research Desk
-Re: Solara home battery sales and pricing trends, Northstar (2024-2025)
+Re: Solara Home Battery Sales and Pricing Trends (Northstar, 2024-2025)
 
-Overview
-Solara's Northstar home battery business expanded in 2025 alongside growth in residential rooftop solar.
+Solara sold 4,000 home battery units in Northstar in 2025, up from 3,000 in 2024 — unit growth of about 33% [P03]. The average installed price fell from 8,000 to 7,600 credits, a decline of 5% [P04]. Multiplying units by price implies gross sales value rising from roughly 24.0 million to 30.4 million credits (about +27%); this is a derived estimate, not a reported figure.
 
-Sales volume
-Solara sold 4,000 home battery units in Northstar in 2025, up from 3,000 in 2024 — an increase of 1,000 units, or roughly 33% [P03]. These figures cover Solara only and do not represent the entire market [P03].
+The demand backdrop appears supportive: residential rooftop solar capacity in Northstar increased from 40 MW in 2024 to 55 MW in 2025, and total rooftop solar reached 120 MW [P01][P02]. However, the corpus does not establish any causal or customer-level link between solar installations and battery purchases, so this context should be treated as indicative only.
 
-Pricing
-Solara's average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025, a decline of 400 credits, or 5% [P04]. Reported prices exclude maintenance [P04].
+Taken together, rising volumes alongside falling prices are consistent with scaling and price competition, but the corpus contains no data on Solara's costs, margins, product mix, or competitors, so the drivers of the trend cannot be confirmed.
 
-Derived sales value
-Multiplying units by average installed price implies an installed sales value of roughly 24.0 million credits in 2024 (3,000 × 8,000) and 30.4 million credits in 2025 (4,000 × 7,600), up about 27%. This is a derived estimate, not reported revenue.
+Key limitations: (1) Solara's sales count is not the entire market, so no market share can be calculated [P03]; (2) prices exclude maintenance, so total cost-of-ownership trends are unknown [P04]; (3) unit capacity (kWh) is not reported, meaning unit sales may not reflect storage capacity sold; (4) coverage is limited to Northstar and 2024-2025, with no incentive or policy data.
 
-Demand context
-Northstar residential rooftop solar capacity rose from 40 MW in 2024 to 55 MW in 2025, while total rooftop solar grew from 100 MW to 120 MW [P02][P01]. Installations are measured as new capacity, not electricity generated [P01], so capacity additions are not directly comparable to battery unit sales.
+Conclusion: Solara combined strong unit growth with a modest price reduction, and the implied revenue increase suggests volume growth more than offset the price decline. We recommend obtaining market-wide unit data and all-in installed costs before drawing firm competitive conclusions.
 
-Assessment
-Volume growth (≈33%) outpaced the price decline (5%), consistent with a scaling market and moderating unit pricing. The corpus does not establish causality between solar growth and battery adoption, nor does it provide competitor prices, market shares, margins, incentives, or per-unit battery capacity. Because maintenance is excluded from pricing [P04], total cost of ownership cannot be assessed.
-
-Limitations
-- Solara unit sales are not total-market figures [P03].
-- Prices exclude maintenance and any ancillary costs [P04].
-- No competitor, margin, or price-tier data are available.
-- Solar figures measure capacity additions, not generation or customer bill savings [P01].
-
-Footnotes
-[P01] Northstar installed 120 MW of rooftop solar in 2025, up from 100 MW in 2024; installations are new capacity, not electricity generated.
-[P02] Residential rooftop solar rose from 40 MW to 55 MW (2024-2025); commercial rose from 60 MW to 65 MW.
-[P03] Solara sold 4,000 units in 2025 versus 3,000 in 2024; the sales count does not represent the entire market.
-[P04] Solara's average installed price declined from 8,000 to 7,600 credits (2024-2025); prices exclude maintenance.
+Footnotes:
+[P01] Northstar total rooftop solar installations, 2024-2025 (fictional).
+[P02] Northstar residential and commercial rooftop solar installations, 2024-2025 (fictional).
+[P03] Solara home battery unit sales, Northstar, 2024-2025 (fictional).
+[P04] Solara average installed home battery price, excluding maintenance, 2024-2025 (fictional).

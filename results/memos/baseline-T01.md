@@ -1,19 +1,19 @@
-# baseline T01 — status: completed
+MEMORANDUM
 
-word_count=327 length_pass=True citations=True invalid=[]
+To: Research File
+From: Market Analysis
+Re: Rooftop Solar Installation Trends in Northstar
 
-Research Memo — Rooftop Solar Installation Trends in Northstar
+Overall growth. Northstar installed 120 megawatts (MW) of rooftop solar capacity in 2025, up from 100 MW in 2024, a net increase of 20 MW, or 20% year over year. These figures measure new capacity additions, not electricity generated [P01].
 
-Northstar’s rooftop solar market expanded in 2025. New installations reached 120 megawatts, up from 100 megawatts in 2024, implying a net addition of 20 megawatts [P01]. The reported metric is new capacity, not electricity generated, so the figures do not quantify actual energy output [P01].
+Segment composition. Growth was concentrated in the residential segment, which rose from 40 MW to 55 MW between 2024 and 2025, while commercial installations increased more modestly, from 60 MW to 65 MW [P02]. Residential additions therefore accounted for 15 of the 20 MW total increase and roughly 46% of 2025 installations, up from 40% in 2024; commercial installations correspondingly fell from 60% to roughly 54% of annual additions [P02]. This suggests a shift in the mix of new rooftop solar toward homes, though the corpus does not explain the cause.
 
-Growth was driven mainly by the residential segment. Residential rooftop solar capacity increased from 40 megawatts in 2024 to 55 megawatts in 2025, while commercial capacity increased from 60 to 65 megawatts [P02]. Using those figures, residential systems supplied 15 megawatts of the 20-megawatt net increase and commercial systems supplied 5 megawatts [P01][P02]. Commercial capacity remained slightly larger than residential capacity in 2025, but its increase was smaller.
+Adjacent indicators. Solara, a fictional firm, sold 4,000 home battery units in Northstar in 2025 versus 3,000 in 2024, and reduced its average installed battery price from 8,000 to 7,600 credits; prices exclude maintenance [P03][P04]. Because Solara's sales do not represent the entire market, and batteries are not solar capacity, these figures should be read only as context on distributed-energy economics, not as direct evidence of solar demand.
 
-Interpretation: the data indicate continued deployment with a stronger residential contribution. A related signal is that fictional firm Solara sold 4,000 home battery units in 2025 versus 3,000 in 2024 and reduced its average installed battery price from 8,000 to 7,600 credits, excluding maintenance [P03][P04]. However, Solara’s sales count is not the whole market, and the corpus does not show whether these batteries were paired with rooftop solar [P03][P04]. Storage should therefore be treated as context, not evidence of causation.
+Limitations. The corpus covers only two years and provides no data on policy incentives, photovoltaic system prices, electricity tariffs, system sizes, sub-regional distribution, capacity factors, or actual generation, so drivers and outlook cannot be established [P01][P02]. All entities and figures are fictional and invented for this assignment.
 
-Limitations: the corpus lacks policy, incentive, electricity-price, financing, interconnection, system-size, intra-Northstar geographic, capacity-factor, and generation data. It also provides no basis for comparing rooftop solar with utility-scale solar or other generation. The trend assessment is limited to installed capacity.
-
-Sources
-[P01] Fictional Northstar installation data: 120 MW in 2025 and 100 MW in 2024; installations are new capacity, not generation.
-[P02] Fictional Northstar segment data: residential 40 to 55 MW and commercial 60 to 65 MW, 2024–2025.
-[P03] Fictional Solara home-battery sales: 4,000 units in 2025 and 3,000 in 2024; not the entire market.
-[P04] Fictional Solara average installed battery price: 8,000 credits in 2024 and 7,600 credits in 2025; excludes maintenance.
+Sources:
+[P01] Northstar rooftop solar installations: 120 MW (2025) vs. 100 MW (2024); capacity, not generation.
+[P02] Residential 40→55 MW; commercial 60→65 MW (2024–2025).
+[P03] Solara home battery sales: 4,000 units (2025) vs. 3,000 (2024); not whole market.
+[P04] Solara average installed battery price: 7,600 credits (2025) vs. 8,000 (2024); excludes maintenance.
