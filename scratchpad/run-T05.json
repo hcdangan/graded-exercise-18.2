@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T05",
-  "updated_at": "2026-12-07T07:31:37Z",
+  "updated_at": "2026-12-07T08:11:04Z",
   "status": "completed",
   "state": {
     "topic": "Assess CareBridge remote consultations and patient satisfaction.",
@@ -25,10 +25,10 @@
     ],
     "draft_memo": {
       "title": "CareBridge Remote Consultations and Patient Satisfaction",
-      "body": "CareBridge expanded remote consultation capacity in 2025 while reported patient satisfaction also rose modestly. The provider completed 24,000 remote consultations in 2025, up from 20,000 in 2024, and remote visits accounted for 30% of total consultations in 2025 [P09]. The fictional patient survey recorded 80% satisfaction with remote consultations in 2025 versus 78% in 2024 [P10]. Taken together, the two findings suggest growth in delivery was not accompanied by a measurable decline in the reported experience, and the two-percentage-point satisfaction gain points to slight improvement rather than deterioration. However, the evidence does not establish that higher volume caused the satisfaction change, nor does it show whether the gain is statistically meaningful, clinically important, or stable across subgroups.\n\nInterpretation should be cautious. The surveys used different respondents each year, so the 2024 and 2025 results are not a matched cohort and may reflect sampling, case-mix, seasonal, or question-context differences rather than a true change in sentiment [P10]. The consultation totals and share measure activity and mix, not quality, access barriers, clinical outcomes, equity, technical reliability, or the reasons patients were satisfied [P09]. No denominators for total consultations beyond the stated 30% share, no response rates, no demographic breakdowns, no margin of error, and no definition of satisfaction are provided. Accordingly, the memo supports a narrow conclusion: CareBridge delivered substantially more remote consultations in 2025 and reported a small year-over-year satisfaction increase, but the available data are insufficient to judge performance trends, compare channels reliably, or attribute causality. A follow-up should use consistent respondents, response-rate reporting, confidence intervals, subgroup results, and linked operational and outcome measures.",
+      "body": "CareBridge's remote consultation activity increased in 2025: the provider delivered 24,000 remote consultations, up from 20,000 in 2024, a rise of 4,000 consultations or 20% [P09]. Remote visits accounted for 30% of all consultations in 2025, implying roughly 80,000 total consultations after rounding [P09]. The evidence does not provide the 2024 remote-consultation share, so the change in mix cannot be measured across the two years [P09]. This growth indicates that remote delivery became a larger part of CareBridge's service mix, although the evidence does not show why demand changed or whether access, staffing, reimbursement, or patient preference drove it [P09]. Patient satisfaction was 80% for remote consultations in 2025, compared with 78% in 2024, a two-percentage-point increase [P10]. Because the surveys used different respondents each year, the change should not be read as the same patients becoming more satisfied; it is a separate cross-sectional comparison [P10]. The two-point gap is also modest, and the evidence does not report confidence intervals, response rates, sample sizes, case-mix, or question wording, so it cannot establish statistical or clinical significance [P10]. Nor does it identify which patients were eligible for remote care or how nonrespondents might have differed [P10]. Overall, the evidence supports a cautiously positive operational assessment: remote consultations expanded materially while reported satisfaction remained high and edged upward. However, the figures are fictional, the satisfaction instrument and sampling frame are not described, and year-to-year respondent changes limit comparability. The memo should therefore treat the results as directional only and avoid benchmarking them against external providers or using them to claim causality without further validation [P09] [P10].",
       "footnotes": [
-        "[P09] CareBridge activity figures are fictional and cover completed remote consultations (24,000 in 2025; 20,000 in 2024) and the 2025 remote share of total consultations (30%).",
-        "[P10] Satisfaction figures are fictional survey results (80% in 2025; 78% in 2024) from different respondents each year; response rates, margins of error, subgroup detail, and satisfaction definitions were not supplied."
+        "[P09] Fictional CareBridge figures: 24,000 remote consultations in 2025 versus 20,000 in 2024; remote consultations were 30% of total consultations in 2025. No 2024 share or causal explanation is provided.",
+        "[P10] Fictional patient survey results: 80% satisfaction in 2025 versus 78% in 2024; respondents differed each year, and no sample sizes, response rates, intervals, or wording are supplied."
       ]
     },
     "review_verdict": {
@@ -107,10 +107,10 @@
       },
       {
         "role": "assistant",
-        "content": "CareBridge Remote Consultations and Patient Satisfaction\n\nCareBridge expanded remote consultation capacity in 2025 while reported patient satisfaction also rose modestly. The provider completed 24,000 remote consultations in 2025, up from 20,000 in 2024, and remote visits accounted for 30% of total consultations in 2025 [P09]. The fictional patient survey recorded 80% satisfaction with remote consultations in 2025 versus 78% in 2024 [P10]. Taken together, the two findings suggest growth in delivery was not accompanied by a measurable decline in the reported experience, and the two-percentage-point satisfaction gain points to slight improvement rather than deterioration. However, the evidence does not establish that higher volume caused the satisfaction change, nor does it show whether the gain is statistically meaningful, clinically important, or stable across subgroups.\n\nInterpretation should be cautious. The surveys used different respondents each year, so the 2024 and 2025 results are not a matched cohort and may reflect sampling, case-mix, seasonal, or question-context differences rather than a true change in sentiment [P10]. The consultation totals and share measure activity and mix, not quality, access barriers, clinical outcomes, equity, technical reliability, or the reasons patients were satisfied [P09]. No denominators for total consultations beyond the stated 30% share, no response rates, no demographic breakdowns, no margin of error, and no definition of satisfaction are provided. Accordingly, the memo supports a narrow conclusion: CareBridge delivered substantially more remote consultations in 2025 and reported a small year-over-year satisfaction increase, but the available data are insufficient to judge performance trends, compare channels reliably, or attribute causality. A follow-up should use consistent respondents, response-rate reporting, confidence intervals, subgroup results, and linked operational and outcome measures.\n\nFootnotes:\n[P09] CareBridge activity figures are fictional and cover completed remote consultations (24,000 in 2025; 20,000 in 2024) and the 2025 remote share of total consultations (30%).\n[P10] Satisfaction figures are fictional survey results (80% in 2025; 78% in 2024) from different respondents each year; response rates, margins of error, subgroup detail, and satisfaction definitions were not supplied.",
+        "content": "CareBridge Remote Consultations and Patient Satisfaction\n\nCareBridge's remote consultation activity increased in 2025: the provider delivered 24,000 remote consultations, up from 20,000 in 2024, a rise of 4,000 consultations or 20% [P09]. Remote visits accounted for 30% of all consultations in 2025, implying roughly 80,000 total consultations after rounding [P09]. The evidence does not provide the 2024 remote-consultation share, so the change in mix cannot be measured across the two years [P09]. This growth indicates that remote delivery became a larger part of CareBridge's service mix, although the evidence does not show why demand changed or whether access, staffing, reimbursement, or patient preference drove it [P09]. Patient satisfaction was 80% for remote consultations in 2025, compared with 78% in 2024, a two-percentage-point increase [P10]. Because the surveys used different respondents each year, the change should not be read as the same patients becoming more satisfied; it is a separate cross-sectional comparison [P10]. The two-point gap is also modest, and the evidence does not report confidence intervals, response rates, sample sizes, case-mix, or question wording, so it cannot establish statistical or clinical significance [P10]. Nor does it identify which patients were eligible for remote care or how nonrespondents might have differed [P10]. Overall, the evidence supports a cautiously positive operational assessment: remote consultations expanded materially while reported satisfaction remained high and edged upward. However, the figures are fictional, the satisfaction instrument and sampling frame are not described, and year-to-year respondent changes limit comparability. The memo should therefore treat the results as directional only and avoid benchmarking them against external providers or using them to claim causality without further validation [P09] [P10].\n\nFootnotes:\n[P09] Fictional CareBridge figures: 24,000 remote consultations in 2025 versus 20,000 in 2024; remote consultations were 30% of total consultations in 2025. No 2024 share or causal explanation is provided.\n[P10] Fictional patient survey results: 80% satisfaction in 2025 versus 78% in 2024; respondents differed each year, and no sample sizes, response rates, intervals, or wording are supplied.",
         "node": "writer",
         "turn": 2,
-        "tokens": 596
+        "tokens": 579
       },
       {
         "role": "system",
@@ -135,7 +135,7 @@
       },
       {
         "role": "user",
-        "content": "review inputs: memo 332 rendered words in 3 System One chunks; static rubric: 5 rules",
+        "content": "review inputs: memo 335 rendered words in 3 System One chunks; static rubric: 5 rules",
         "node": "reviewer",
         "turn": 3,
         "tokens": 22
@@ -158,19 +158,19 @@
     "rejections": 0,
     "research_attempts": 1,
     "mcp_calls": 3,
-    "total_tokens": 8724,
+    "total_tokens": 10762,
     "usage_complete": true,
     "per_call_usage": [
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "3fda05dda0f4405fb7b36d12176d2666",
+        "response_id": "5cd7b37b3ba14e0e96bba85c659297e6",
         "usage": {
-          "completion_tokens": 49,
+          "completion_tokens": 54,
           "prompt_tokens": 339,
-          "total_tokens": 388,
+          "total_tokens": 393,
           "completion_tokens_details": {
-            "reasoning_tokens": 36
+            "reasoning_tokens": 41
           },
           "prompt_tokens_details": {
             "cached_tokens": 256,
@@ -185,13 +185,13 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "8eb52d3462cc4b99a1398042ac4c5d4e",
+        "response_id": "dc68f84246454091bad13a92b63fdb14",
         "usage": {
-          "completion_tokens": 145,
+          "completion_tokens": 115,
           "prompt_tokens": 339,
-          "total_tokens": 484,
+          "total_tokens": 454,
           "completion_tokens_details": {
-            "reasoning_tokens": 134
+            "reasoning_tokens": 104
           },
           "prompt_tokens_details": {
             "cached_tokens": 256,
@@ -206,16 +206,16 @@
       {
         "node": "writer",
         "model": "LongCat-2.5",
-        "response_id": "a154b0f91151443b88d384d48cd6c029",
+        "response_id": "80564ddad7b54a2d83561e3feaa85d83",
         "usage": {
-          "completion_tokens": 3494,
+          "completion_tokens": 4772,
           "prompt_tokens": 328,
-          "total_tokens": 3822,
+          "total_tokens": 5100,
           "completion_tokens_details": {
-            "reasoning_tokens": 2956
+            "reasoning_tokens": 4213
           },
           "prompt_tokens_details": {
-            "cached_tokens": 0,
+            "cached_tokens": 256,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -227,16 +227,16 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "3e0a0335-cb48-4bb2-9f41-a6439650122f",
+        "response_id": "4976389f-db69-4bca-ba9e-ade5f5dce323",
         "usage": {
-          "completion_tokens": 388,
+          "completion_tokens": 1137,
           "prompt_tokens": 339,
-          "total_tokens": 727,
+          "total_tokens": 1476,
           "completion_tokens_details": {
-            "reasoning_tokens": 376
+            "reasoning_tokens": 1125
           },
           "prompt_tokens_details": {
-            "cached_tokens": 0,
+            "cached_tokens": 256,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -250,9 +250,9 @@
         "model": "laya",
         "source": "system_one",
         "usage": {
-          "input_tokens": 3303,
+          "input_tokens": 3339,
           "output_tokens": 0,
-          "total_tokens": 3303
+          "total_tokens": 3339
         }
       }
     ],
@@ -268,51 +268,51 @@
         "variant": 0,
         "model": "laya",
         "decision": "accept",
-        "confidence": 0.0789,
+        "confidence": 0.0452,
         "reasons": [
           "System One chunk 3/3: tone/structure needs work"
         ],
         "error": null,
         "chunks": 3,
         "usage": {
-          "input_tokens": 3303,
+          "input_tokens": 3339,
           "output_tokens": 0
         },
         "answers": {
           "verdict": {
             "type": "choice",
-            "confidence": 0.0484,
+            "confidence": 0.0042,
             "action": {
               "act_probability": 1.0
             },
             "choice": "accept",
             "probabilities": {
-              "accept": 0.6287,
-              "revise": 0.3713
+              "accept": 0.5381,
+              "revise": 0.4619
             }
           },
           "citation_coverage": {
             "type": "choice",
-            "confidence": 0.1161,
+            "confidence": 0.0101,
             "action": {
               "act_probability": 1.0
             },
             "choice": "complete",
             "probabilities": {
-              "complete": 0.6978,
-              "incomplete": 0.3022
+              "complete": 0.559,
+              "incomplete": 0.441
             }
           },
           "tone_structure": {
             "type": "choice",
-            "confidence": 0.0065,
+            "confidence": 0.0148,
             "action": {
               "act_probability": 1.0
             },
             "choice": "needs_work",
             "probabilities": {
-              "acceptable": 0.4526,
-              "needs_work": 0.5474
+              "acceptable": 0.4284,
+              "needs_work": 0.5716
             }
           }
         }

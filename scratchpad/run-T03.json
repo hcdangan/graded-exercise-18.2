@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T03",
-  "updated_at": "2026-12-07T07:19:05Z",
+  "updated_at": "2026-12-07T08:03:31Z",
   "status": "completed",
   "state": {
     "topic": "Assess SwiftCart delivery growth, reliability and costs.",
@@ -20,12 +20,12 @@
       }
     ],
     "draft_memo": {
-      "title": "SwiftCart Delivery Performance",
-      "body": "SwiftCart grew delivery volume while improving reliability, but unit costs also rose. The company completed 1 million deliveries in 2025, up from 800,000 in 2024, a 25% increase calculated from those figures [P05]. The on-time delivery rate rose from 90% to 92% over the same period [P05]. Average cost per delivery increased from 5.00 credits in 2024 to 5.40 credits in 2025, and higher fuel and labour costs were cited in its fictional annual report [P06]. These figures imply that growth and service gains were achieved alongside, not instead of, cost pressure; the 0.40-credit increase equals 8% on the 2024 base. Applied to delivery volumes, implied total delivery cost rose from about 4.0 million credits in 2024 to about 5.4 million credits in 2025 [P05][P06]. This is an estimate, not reported profit or loss. Whether the reliability improvement is sufficient to justify higher costs depends on customer priorities. In a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most [P08]. That is 60% of respondents, but because the survey did not ask respondents to rank every purchasing factor, it shows reliability was the top cited concern among the options assessed, not necessarily the decisive factor in every purchase [P08]. For planning, treat volume growth as solid, reliability as directionally positive, and unit-cost inflation as the main margin risk. Limitations include no cost breakdown between fuel and labour, no data on delivery distance, order size, refunds or late-delivery consequences, and a single buyer survey that may not represent all SwiftCart customers.",
+      "title": "SwiftCart: Growth, Reliability and Cost Pressures",
+      "body": "SwiftCart's delivery volume grew from 800,000 completed deliveries in 2024 to 1,000,000 in 2025, a 25% increase, while the on-time rate improved from 90% to 92%, a two-percentage-point gain [P05]. Growth therefore appears solid, and reliability moved in the right direction, but the improvement is modest rather than transformational. The main cost signal is less favourable: average cost per delivery rose from 5.00 credits in 2024 to 5.40 credits in 2025, an 8% increase, with higher fuel and labour costs cited in the annual report [P06]. On the supplied evidence, unit costs are rising faster than the measured service gain [P05][P06], implying cost pressure that managers should track even though profit impact cannot be determined from these snippets. Customer evidence supports treating reliability as strategically important: in the 2025 online grocery survey, 360 of 600 online buyers, or 60%, valued delivery reliability most [P08]. That result should be read cautiously because the survey did not ask respondents to rank every purchasing factor, so it does not prove reliability outweighs price, speed or selection in all decisions. Overall, SwiftCart enters the next period with credible scale growth and slightly better punctuality, but the cost line warrants close monitoring [P05][P06]. The practical priority is to protect the 92% on-time standard [P05] while testing whether fuel and labour efficiency, routing or pricing actions can slow unit-cost growth without weakening service. The figures are limited to the supplied snippets only, and the annual-report attribution is not independently verified; the survey also carries the stated ranking limitation [P05][P06][P08].",
       "footnotes": [
-        "[P05] SwiftCart delivery and on-time figures for 2024 and 2025, as supplied.",
-        "[P06] Average cost per delivery for 2024 and 2025 and the cited fuel and labour cost explanation, as supplied.",
-        "[P08] 2025 online grocery survey of 600 online buyers; reliability response and survey-ranking limitation, as supplied."
+        "[P05] SwiftCart delivery and on-time figures are as supplied; growth and percentage-point changes are calculated from those figures.",
+        "[P06] Cost figures and the fuel and labour attribution are from the supplied annual-report snippet and were not independently verified.",
+        "[P08] The survey result is as supplied; because respondents did not rank every purchasing factor, 'most' should not be generalised."
       ]
     },
     "review_verdict": {
@@ -55,10 +55,10 @@
       },
       {
         "role": "assistant",
-        "content": "routing decision: researcher (no evidence gathered yet); model proposal: None",
+        "content": "routing decision: researcher (no evidence gathered yet); model proposal: researcher",
         "node": "supervisor",
         "turn": 1,
-        "tokens": 20
+        "tokens": 21
       },
       {
         "role": "tool",
@@ -83,10 +83,10 @@
       },
       {
         "role": "assistant",
-        "content": "routing decision: writer (no draft yet); model proposal: researcher",
+        "content": "routing decision: writer (no draft yet); model proposal: writer",
         "node": "supervisor",
         "turn": 2,
-        "tokens": 17
+        "tokens": 16
       },
       {
         "role": "system",
@@ -104,10 +104,10 @@
       },
       {
         "role": "assistant",
-        "content": "SwiftCart Delivery Performance\n\nSwiftCart grew delivery volume while improving reliability, but unit costs also rose. The company completed 1 million deliveries in 2025, up from 800,000 in 2024, a 25% increase calculated from those figures [P05]. The on-time delivery rate rose from 90% to 92% over the same period [P05]. Average cost per delivery increased from 5.00 credits in 2024 to 5.40 credits in 2025, and higher fuel and labour costs were cited in its fictional annual report [P06]. These figures imply that growth and service gains were achieved alongside, not instead of, cost pressure; the 0.40-credit increase equals 8% on the 2024 base. Applied to delivery volumes, implied total delivery cost rose from about 4.0 million credits in 2024 to about 5.4 million credits in 2025 [P05][P06]. This is an estimate, not reported profit or loss. Whether the reliability improvement is sufficient to justify higher costs depends on customer priorities. In a 2025 online grocery survey, 360 of 600 online buyers valued delivery reliability most [P08]. That is 60% of respondents, but because the survey did not ask respondents to rank every purchasing factor, it shows reliability was the top cited concern among the options assessed, not necessarily the decisive factor in every purchase [P08]. For planning, treat volume growth as solid, reliability as directionally positive, and unit-cost inflation as the main margin risk. Limitations include no cost breakdown between fuel and labour, no data on delivery distance, order size, refunds or late-delivery consequences, and a single buyer survey that may not represent all SwiftCart customers.\n\nFootnotes:\n[P05] SwiftCart delivery and on-time figures for 2024 and 2025, as supplied.\n[P06] Average cost per delivery for 2024 and 2025 and the cited fuel and labour cost explanation, as supplied.\n[P08] 2025 online grocery survey of 600 online buyers; reliability response and survey-ranking limitation, as supplied.",
+        "content": "SwiftCart: Growth, Reliability and Cost Pressures\n\nSwiftCart's delivery volume grew from 800,000 completed deliveries in 2024 to 1,000,000 in 2025, a 25% increase, while the on-time rate improved from 90% to 92%, a two-percentage-point gain [P05]. Growth therefore appears solid, and reliability moved in the right direction, but the improvement is modest rather than transformational. The main cost signal is less favourable: average cost per delivery rose from 5.00 credits in 2024 to 5.40 credits in 2025, an 8% increase, with higher fuel and labour costs cited in the annual report [P06]. On the supplied evidence, unit costs are rising faster than the measured service gain [P05][P06], implying cost pressure that managers should track even though profit impact cannot be determined from these snippets. Customer evidence supports treating reliability as strategically important: in the 2025 online grocery survey, 360 of 600 online buyers, or 60%, valued delivery reliability most [P08]. That result should be read cautiously because the survey did not ask respondents to rank every purchasing factor, so it does not prove reliability outweighs price, speed or selection in all decisions. Overall, SwiftCart enters the next period with credible scale growth and slightly better punctuality, but the cost line warrants close monitoring [P05][P06]. The practical priority is to protect the 92% on-time standard [P05] while testing whether fuel and labour efficiency, routing or pricing actions can slow unit-cost growth without weakening service. The figures are limited to the supplied snippets only, and the annual-report attribution is not independently verified; the survey also carries the stated ranking limitation [P05][P06][P08].\n\nFootnotes:\n[P05] SwiftCart delivery and on-time figures are as supplied; growth and percentage-point changes are calculated from those figures.\n[P06] Cost figures and the fuel and labour attribution are from the supplied annual-report snippet and were not independently verified.\n[P08] The survey result is as supplied; because respondents did not rank every purchasing factor, 'most' should not be generalised.",
         "node": "writer",
         "turn": 2,
-        "tokens": 492
+        "tokens": 539
       },
       {
         "role": "system",
@@ -132,7 +132,7 @@
       },
       {
         "role": "user",
-        "content": "review inputs: memo 312 rendered words in 2 System One chunks; static rubric: 5 rules",
+        "content": "review inputs: memo 327 rendered words in 2 System One chunks; static rubric: 5 rules",
         "node": "reviewer",
         "turn": 3,
         "tokens": 22
@@ -155,22 +155,22 @@
     "rejections": 0,
     "research_attempts": 1,
     "mcp_calls": 3,
-    "total_tokens": 12486,
+    "total_tokens": 10919,
     "usage_complete": true,
     "per_call_usage": [
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "e18c10af8ebb474eb92f043257ac575f",
+        "response_id": "238379f733fa4325a205e25de825eb51",
         "usage": {
-          "completion_tokens": 27,
+          "completion_tokens": 41,
           "prompt_tokens": 340,
-          "total_tokens": 367,
+          "total_tokens": 381,
           "completion_tokens_details": {
-            "reasoning_tokens": 17
+            "reasoning_tokens": 28
           },
           "prompt_tokens_details": {
-            "cached_tokens": 0,
+            "cached_tokens": 256,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -182,16 +182,16 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "12e55b6eea49496ead09cad0b2564dec",
+        "response_id": "abee471995b04c799089e534a35018d7",
         "usage": {
-          "completion_tokens": 2095,
+          "completion_tokens": 338,
           "prompt_tokens": 340,
-          "total_tokens": 2435,
+          "total_tokens": 678,
           "completion_tokens_details": {
-            "reasoning_tokens": 2082
+            "reasoning_tokens": 327
           },
           "prompt_tokens_details": {
-            "cached_tokens": 0,
+            "cached_tokens": 256,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -203,16 +203,16 @@
       {
         "node": "writer",
         "model": "LongCat-2.5",
-        "response_id": "204181cce7224266aff2fd932d108052",
+        "response_id": "7d3e9332b421422aafcdfd3896acf05b",
         "usage": {
-          "completion_tokens": 5997,
+          "completion_tokens": 6287,
           "prompt_tokens": 364,
-          "total_tokens": 6361,
+          "total_tokens": 6651,
           "completion_tokens_details": {
-            "reasoning_tokens": 5489
+            "reasoning_tokens": 5777
           },
           "prompt_tokens_details": {
-            "cached_tokens": 0,
+            "cached_tokens": 256,
             "audio_tokens": 0,
             "image_tokens": 0,
             "video_tokens": 0,
@@ -224,13 +224,13 @@
       {
         "node": "supervisor",
         "model": "LongCat-2.5",
-        "response_id": "33e0e5d6-ec5d-450c-aac7-3cf8d871b6fc",
+        "response_id": "06210724-a5b0-4593-9622-e60d46e741a4",
         "usage": {
-          "completion_tokens": 436,
+          "completion_tokens": 232,
           "prompt_tokens": 340,
-          "total_tokens": 776,
+          "total_tokens": 572,
           "completion_tokens_details": {
-            "reasoning_tokens": 424
+            "reasoning_tokens": 220
           },
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -247,9 +247,9 @@
         "model": "laya",
         "source": "system_one",
         "usage": {
-          "input_tokens": 2547,
+          "input_tokens": 2637,
           "output_tokens": 0,
-          "total_tokens": 2547
+          "total_tokens": 2637
         }
       }
     ],
@@ -265,49 +265,51 @@
         "variant": 0,
         "model": "laya",
         "decision": "accept",
-        "confidence": 0.0119,
-        "reasons": [],
+        "confidence": 0.0433,
+        "reasons": [
+          "System One chunk 2/2: tone/structure needs work"
+        ],
         "error": null,
         "chunks": 2,
         "usage": {
-          "input_tokens": 2547,
+          "input_tokens": 2637,
           "output_tokens": 0
         },
         "answers": {
           "verdict": {
             "type": "choice",
-            "confidence": 0.0076,
+            "confidence": 0.0404,
             "action": {
               "act_probability": 1.0
             },
             "choice": "accept",
             "probabilities": {
-              "accept": 0.5513,
-              "revise": 0.4487
+              "accept": 0.6177,
+              "revise": 0.3823
             }
           },
           "citation_coverage": {
             "type": "choice",
-            "confidence": 0.0002,
+            "confidence": 0.0242,
             "action": {
               "act_probability": 1.0
             },
             "choice": "complete",
             "probabilities": {
-              "complete": 0.509,
-              "incomplete": 0.491
+              "complete": 0.5913,
+              "incomplete": 0.4087
             }
           },
           "tone_structure": {
             "type": "choice",
-            "confidence": 0.0048,
+            "confidence": 0.0,
             "action": {
               "act_probability": 1.0
             },
-            "choice": "acceptable",
+            "choice": "needs_work",
             "probabilities": {
-              "acceptable": 0.541,
-              "needs_work": 0.459
+              "acceptable": 0.4989,
+              "needs_work": 0.5011
             }
           }
         }

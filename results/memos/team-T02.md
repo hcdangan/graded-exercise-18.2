@@ -1,11 +1,15 @@
 Solara Home Battery Sales and Pricing Trends
 
-Solara’s Northstar home battery business grew in 2025 [P03], but the available evidence supports only a narrow read on company-level volume and installed pricing rather than total market conditions. The firm sold 4,000 home battery units in Northstar in 2025, compared with 3,000 in 2024, an increase of 1,000 units, or about 33.3 percent [P03]. Because the reported sales count does not represent the entire market [P03], this growth should not be read as market share, category expansion, or competitor performance; it measures Solara’s own counted units only.
+Solara's home battery business in Northstar grew in 2025 [P03]. The firm sold 4,000 units in 2025, up from 3,000 in 2024, an increase of 1,000 units [P03]. Even so, this sales count does not represent the entire market, so it cannot support conclusions about total category size or Solara's market share [P03].
 
-On price, Solara reduced the average installed price of its home battery from 8,000 credits in 2024 to 7,600 credits in 2025 [P04]. That is a decline of 400 credits, or 5 percent, using the supplied averages [P04]. The price figures exclude maintenance [P04], so they do not capture total cost of ownership, service contracts, financing, incentives, or installation variations beyond the stated installed basis. The combined pattern is higher unit volume alongside a lower average installed price [P03][P04], consistent with either stronger demand at a reduced price point or a change in product mix, promotion, customer mix, or discounting; the snippets do not identify the cause.
+Solara also reduced its average installed price from 8,000 credits in 2024 to 7,600 credits in 2025, a decline of 400 credits, or roughly 5 percent [P04]. The stated prices exclude maintenance, so they do not reflect the full cost of ownership [P04].
 
-Limitations are material. The evidence covers company-level unit counts and average installed prices for one fictional firm in one region across two years [P03][P04]. No data are provided on revenue, margins, backlog, cancellations, competitors, market size, seasonality, battery capacity, warranty, or maintenance costs. The 2024-to-2025 comparison is also short, so it should not be extrapolated into a long-run trend. A reasonable conclusion is that Solara sold more batteries while lowering its stated average installed price in Northstar [P03][P04]; broader market claims would require additional evidence.
+Viewed together, lower unit pricing accompanied higher unit volume in 2025 [P03][P04]. A reasonable reading is that the price cut supported demand, but the evidence does not establish causation; competitor pricing, incentives, and product changes are not documented in the supplied materials. Because the volume figure covers Solara's own sales only [P03], this memo cannot say whether the broader market expanded or contracted. Because maintenance is excluded [P04], the effective cost per unit may be higher than the quoted installed prices.
+
+Several limitations apply. The sales data are limited to Solara and Northstar and do not describe the whole market [P03]. The price data exclude maintenance [P04]. No information is provided on installed base, margins, seasonality, or competitor behavior, and the price change is derived only from the annual average points supplied.
+
+In sum, Solara sold 4,000 units in 2025 versus 3,000 in 2024 [P03], while its average installed price fell to 7,600 credits from 8,000 credits [P04]. Both trends are directionally clear but bounded by the stated scope limits [P03][P04].
 
 Footnotes:
-[P03] note: Solara sold 4,000 units in Northstar in 2025 versus 3,000 in 2024; this count does not represent the entire market.
-[P04] note: average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025; prices exclude maintenance.
+[P03] Solara sold 4,000 home battery units in Northstar in 2025 versus 3,000 in 2024; the sales count does not represent the entire market.
+[P04] Solara's average installed price fell from 8,000 credits in 2024 to 7,600 credits in 2025; prices exclude maintenance.

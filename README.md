@@ -116,17 +116,19 @@ error-amplification discussion. Per-topic evidence: `traces/run-T0*.jsonl`,
 
 | topic | team status | turns | rejections | mcp_calls | tokens | baseline status |
 |---|---|---|---|---|---|---|
-| T01 | completed | 4 | 0 | 3 | 7,765 | completed (auto pass) |
-| T02 | completed | 4 | 0 | 3 | 9,311 | completed (auto pass) |
-| T03 | completed | 4 | 0 | 3 | 12,486 | completed, length fail (378 words) |
-| T04 | completed | 8 | 2 | 3 | 31,484 | completed (auto pass) |
-| T05 | completed | 4 | 0 | 3 | 8,724 | completed (auto pass) |
+| T01 | completed | 4 | 0 | 3 | 10,174 | completed (auto pass) |
+| T02 | completed | 6 | 1 | 3 | 23,977 | completed (auto pass) |
+| T03 | completed | 4 | 0 | 3 | 10,919 | **error (`TimeoutError`)** |
+| T04 | completed | 6 | 1 | 3 | 16,616 | completed, length fail (389 words) |
+| T05 | completed | 4 | 0 | 3 | 10,762 | completed (auto pass) |
 
-Execution failures: baseline 0/5, team 0/5 → error amplification undefined (0/0);
-both counts are reported in `results/comparison.md`. Counting the evaluator's automatic
-length/citation checks, baseline fails 1/5 (T03 length) and the team 0/5. Token totals:
-baseline ≈16.8k vs team ≈69.8k (team makes several calls per topic; fairness caveat in
-`results/comparison.md`). Stretch-mode costs are reported separately there.
+Execution failures: baseline 1/5 (T03 timed out), team 0/5 → error amplification
+**0.0** (≤ 1.0 target met); both counts are reported in `results/comparison.md`.
+Automatic-check failures among completed memos: baseline 1/4 (T04 length), team 0/5;
+counting the execution error as a failure gives baseline 2/5 vs team 0/5. Token totals:
+baseline ≈17.7k across its 4 completed topics (T03 usage unknown) vs team ≈72.4k across
+5 (team makes several calls per topic; fairness caveat in `results/comparison.md`).
+Stretch-mode costs are reported separately there.
 
 Manual rubric review: pending / recorded in `results/manual_review.md` (reviewer: the
 learner; `rubric_pass` is only set there, never in the harness file).
@@ -135,9 +137,11 @@ learner; `rubric_pass` is only set there, never in the harness file).
 
 * The reviewer checks rubric surface (length, citation form/coverage, tone); it cannot
   verify factual support — that requires the manual review.
-* On the 2026-12-07 run System One/Laya was unreachable for T01 and T02, so those memos
-  were accepted on deterministic checks only (`votes[].error` and traces record this);
-  reviewer-model claims therefore rest on three topics.
+* In the latest 2026-12-07 run System One/Laya was reachable for all five topics and cast
+  a recorded vote on every memo; an earlier same-day run had T01/T02 fall back to
+  deterministic checks, which that run's traces/output still show.
+* The latest baseline T03 run ended in `TimeoutError`, so baseline token totals cover only
+  the four completed topics; `evaluate.py` records the error class but not the cause.
 * Compaction triggers only above an estimated 8,000 message tokens; short seed runs
   may stay below it. `tests/test_memory.py::test_synthetic_over_8000_fires_once_and_logs_trace`
   proves the mechanism deterministically; seed-run truth is reported, not claimed.
