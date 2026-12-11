@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "topic_id": "T01-screenshot",
+  "updated_at": "2026-12-11T18:12:36Z",
+  "status": "completed",
+  "state": {
+    "topic": "Assess rooftop solar installation trends in Northstar.",
+    "snippets": [
+      {
+        "text": "In 2025, the fictional Northstar region installed 120 megawatts of rooftop solar, up from 100 megawatts in 2024.",
+        "source": "P01"
+      },
+      {
+        "text": "Northstar's residential rooftop solar installations increased from 40 to 55 megawatts between 2024 and 2025.",
+        "source": "P02"
+      },
+      {
+        "text": "Installations are measured as new capacity, not electricity generated.",
+        "source": "P01"
+      },
+      {
+        "text": "Commercial installations increased from 60 to 65 megawatts over the same period.",
+        "source": "P02"
+      }
+    ],
+    "draft_memo": {
+      "title": "Northstar Rooftop Solar Installation Trends",
+      "body": "Northstar is a fictional region, so the figures below describe an illustrative market rather than a real jurisdiction [P01]. In 2025, Northstar added 120 megawatts of rooftop solar capacity, up from 100 megawatts in 2024 [P01]. That implies a 20-megawatt annual increase and 20 percent growth, calculated from the reported totals [P01]. The evidence measures installations as new capacity, not electricity generated, so the figures should not be read as generation, savings, or emissions outcomes [P01]. Residential installations rose from 40 megawatts in 2024 to 55 megawatts in 2025 [P02]. This is a 15-megawatt increase, or 37.5 percent, and it raises the residential share of reported rooftop capacity from 40 percent to 45.8 percent [P02]. Commercial installations increased from 60 megawatts to 65 megawatts over the same period [P02], a 5-megawatt gain, or 8.3 percent, while the commercial share fell from 60 percent to 54.2 percent [P02]. The residential and commercial figures sum to the reported totals in both years, which supports internal consistency across the two sources [P01][P02]. Because the reported segments match the totals, the memo treats the two categories as the relevant market scope [P01][P02]. The main trend is steady market expansion with a clear shift toward residential projects: residential growth accounted for 75 percent of the total 20-megawatt increase, while commercial growth accounted for the remaining 25 percent [P02]. However, the evidence covers only two annual observations, two customer categories, and capacity additions; it does not explain the drivers of adoption, identify the number of systems or rooftops, report utilization or economics, or include other sectors. Those gaps limit causal interpretation and forecasting confidence [P01][P02].",
+      "footnotes": [
+        "[P01] Fictional Northstar region; reports total rooftop solar additions of 100 MW in 2024 and 120 MW in 2025, measured as new capacity rather than electricity generated.",
+        "[P02] Reports residential rooftop solar additions rising from 40 MW to 55 MW and commercial additions rising from 60 MW to 65 MW between 2024 and 2025."
+      ]
+    },
+    "review_verdict": {
+      "decision": "accept",
+      "reasons": [
+        "deterministic rubric checks passed; System One (Laya) verdict: accept"
+      ]
+    },
+    "turn_count": 4,
+    "summary": "STRUCTURED SUMMARY {\"compaction_count\": 0, \"decisions\": [{\"role\": \"writer\", \"summary\": \"{\\\"title\\\":\\\"Northstar Rooftop Solar Installation Trends\\\",\\\"body\\\":\\\"Northstar is a fictional region, so the figures below describe an illustrative market rather than a real jurisdiction [P01]. In 2025, No…\"}, {\"role\": \"supervisor\", \"summary\": \"routing decision: reviewer (draft ready for review); model proposal: reviewer\"}, {\"role\": \"reviewer_laya\", \"summary\": \"{\\\"verdict\\\": {\\\"type\\\": \\\"choice\\\", \\\"confidence\\\": 0.0079, \\\"action\\\": {\\\"act_probability\\\": 1.0}, \\\"choice\\\": \\\"accept\\\", \\\"probabilities\\\": {\\\"accept\\\": 0.5523, \\\"revise\\\": 0.4477}}, \\\"citation_coverage\\\": {\\\"type\\\": \\\"cho…\"}, {\"role\": \"reviewer_laya\", \"summary\": \"{\\\"verdict\\\": {\\\"type\\\": \\\"choice\\\", \\\"confidence\\\": 0.1532, \\\"action\\\": {\\\"act_probability\\\": 1.0}, \\\"choice\\\": \\\"accept\\\", \\\"probabilities\\\": {\\\"accept\\\": 0.7262, \\\"revise\\\": 0.2738}}, \\\"citation_coverage\\\": {\\\"type\\\": \\\"cho…\"}, {\"role\": \"reviewer\", \"summary\": \"review verdict: accept; reasons: deterministic rubric checks passed; System One (Laya) verdict: accept\"}, {\"role\": \"supervisor\", \"summary\": \"routing decision: __end__ (reviewer accepted the memo)\"}], \"draft_words\": 269, \"evidence_sources\": [\"P01\", \"P02\"], \"mcp_calls\": 3, \"next_action\": \"terminal:completed\", \"pending_role\": null, \"rejections\": 0, \"research_attempts\": 1, \"review_decision\": \"accept\", \"status\": \"completed\", \"status_reason\": \"reviewer accepted the memo\", \"topic\": \"Assess rooftop solar installation trends in Northstar.\", \"topic_id\": \"T01-screenshot\", \"turn_count\": 4}",
+    "status": "completed",
+    "topic_id": "T01-screenshot",
+    "messages": [
+      {
+        "role": "system",
+        "content": "STRUCTURED SUMMARY {\"compaction_count\": 0, \"decisions\": [{\"role\": \"writer\", \"summary\": \"{\\\"title\\\":\\\"Northstar Rooftop Solar Installation Trends\\\",\\\"body\\\":\\\"Northstar is a fictional region, so the figures below describe an illustrative market rather than a real jurisdiction [P01]. In 2025, No…\"}, {\"role\": \"supervisor\", \"summary\": \"routing decision: reviewer (draft ready for review); model proposal: reviewer\"}, {\"role\": \"reviewer_laya\", \"summary\": \"{\\\"verdict\\\": {\\\"type\\\": \\\"choice\\\", \\\"confidence\\\": 0.0079, \\\"action\\\": {\\\"act_probability\\\": 1.0}, \\\"choice\\\": \\\"accept\\\", \\\"probabilities\\\": {\\\"accept\\\": 0.5523, \\\"revise\\\": 0.4477}}, \\\"citation_coverage\\\": {\\\"type\\\": \\\"cho…\"}, {\"role\": \"reviewer_laya\", \"summary\": \"{\\\"verdict\\\": {\\\"type\\\": \\\"choice\\\", \\\"confidence\\\": 0.1532, \\\"action\\\": {\\\"act_probability\\\": 1.0}, \\\"choice\\\": \\\"accept\\\", \\\"probabilities\\\": {\\\"accept\\\": 0.7262, \\\"revise\\\": 0.2738}}, \\\"citation_coverage\\\": {\\\"type\\\": \\\"cho…\"}, {\"role\": \"reviewer\", \"summary\": \"review verdict: accept; reasons: deterministic rubric checks passed; System One (Laya) verdict: accept\"}, {\"role\": \"supervisor\", \"summary\": \"routing decision: __end__ (reviewer accepted the memo)\"}], \"draft_words\": 269, \"evidence_sources\": [\"P01\", \"P02\"], \"mcp_calls\": 3, \"next_action\": \"terminal:completed\", \"pending_role\": null, \"rejections\": 0, \"research_attempts\": 1, \"review_decision\": \"accept\", \"status\": \"completed\", \"status_reason\": \"reviewer accepted the memo\", \"topic\": \"Assess rooftop solar installation trends in Northstar.\", \"topic_id\": \"T01-screenshot\", \"turn_count\": 4}",
+        "node": "supervisor",
+        "turn": 4,
+        "tokens": 393
+      },
+      {
+        "role": "assistant",
+        "content": "review verdict: accept; reasons: deterministic rubric checks passed; System One (Laya) verdict: accept",
+        "node": "reviewer",
+        "turn": 3,
+        "tokens": 26,
+        "counted": true,
+        "token_source": "estimate"
+      },
+      {
+        "role": "assistant",
+        "content": "routing decision: __end__ (reviewer accepted the memo)",
+        "node": "supervisor",
+        "turn": 4,
+        "tokens": 14,
+        "counted": true,
+        "token_source": "estimate"
+      }
+    ],
+    "rejections": 0,
+    "research_attempts": 1,
+    "mcp_calls": 3,
+    "total_tokens": 8256,
+    "usage_complete": true,
+    "per_call_usage": [
+      {
+        "node": "supervisor",
+        "model": "LongCat-2.5",
+        "response_id": "7144ca82a8424e088af1a8effcf2c311",
+        "usage": {
+          "completion_tokens": 39,
+          "prompt_tokens": 339,
+          "total_tokens": 378,
+          "completion_tokens_details": {
+            "reasoning_tokens": 26
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "supervisor",
+        "model": "LongCat-2.5",
+        "response_id": "a60121812c5847b7b0d228dd2fb6c3a0",
+        "usage": {
+          "completion_tokens": 80,
+          "prompt_tokens": 339,
+          "total_tokens": 419,
+          "completion_tokens_details": {
+            "reasoning_tokens": 69
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "writer",
+        "model": "LongCat-2.5",
+        "response_id": "e4258974118947bda618fd2a92041ca0",
+        "usage": {
+          "completion_tokens": 3699,
+          "prompt_tokens": 331,
+          "total_tokens": 4030,
+          "completion_tokens_details": {
+            "reasoning_tokens": 3131
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "supervisor",
+        "model": "LongCat-2.5",
+        "response_id": "f6e27e5544de49dca278e18200f3cfe2",
+        "usage": {
+          "completion_tokens": 381,
+          "prompt_tokens": 339,
+          "total_tokens": 720,
+          "completion_tokens_details": {
+            "reasoning_tokens": 369
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 256,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "video_tokens": 0,
+            "text_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        }
+      },
+      {
+        "node": "reviewer",
+        "model": "laya",
+        "source": "system_one",
+        "usage": {
+          "input_tokens": 2709,
+          "output_tokens": 0,
+          "total_tokens": 2709
+        }
+      }
+    ],
+    "compaction_count": 1,
+    "last_compacted_message_count": 3,
+    "pending_role": null,
+    "status_reason": "reviewer accepted the memo",
+    "model": "LongCat-2.5",
+    "reviewer_model": "laya",
+    "review_mode": "single",
+    "votes": [
+      {
+        "variant": 0,
+        "model": "laya",
+        "decision": "accept",
+        "confidence": 0.0805,
+        "reasons": [],
+        "error": null,
+        "chunks": 2,
+        "usage": {
+          "input_tokens": 2709,
+          "output_tokens": 0,
+          "total_tokens": 2709
+        },
+        "answers": {
+          "verdict": {
+            "type": "choice",
+            "confidence": 0.1532,
+            "action": {
+              "act_probability": 1.0
+            },
+            "choice": "accept",
+            "probabilities": {
+              "accept": 0.7262,
+              "revise": 0.2738
+            }
+          },
+          "citation_coverage": {
+            "type": "choice",
+            "confidence": 0.0152,
+            "action": {
+              "act_probability": 1.0
+            },
+            "choice": "complete",
+            "probabilities": {
+              "complete": 0.5723,
+              "incomplete": 0.4277
+            }
+          },
+          "tone_structure": {
+            "type": "choice",
+            "confidence": 0.0018,
+            "action": {
+              "act_probability": 1.0
+            },
+            "choice": "acceptable",
+            "probabilities": {
+              "acceptable": 0.5247,
+              "needs_work": 0.4753
+            }
+          }
+        }
+      }
+    ],
+    "plan": [],
+    "planner_mode": false
+  }
+}

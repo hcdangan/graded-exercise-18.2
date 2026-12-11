@@ -170,6 +170,9 @@ class TestVoteMode(AdapterTestCase):
                 result = run_topic(SOLAR_TOPIC, "T88")
         self.assertEqual(result["status"], "completed")
         self.assertTrue(all(vote.get("error") for vote in result["votes"]))
+        # A failed System One call may have consumed unreported tokens; the total is
+        # deliberately null rather than a partial sum.
+        self.assertIsNone(result["total_tokens"])
 
 
 class TestPlannerMode(AdapterTestCase):

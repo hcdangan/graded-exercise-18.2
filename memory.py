@@ -133,6 +133,14 @@ def load_scratchpad(topic_id: str, *, log: Trace | None = None) -> dict[str, Any
 
 
 def estimate_message_tokens(message: dict[str, Any]) -> int:
+    """Token count used by the 8,000-token compaction trigger.
+
+    Messages that only carry prompt context for an exchange are marked
+    ``counted: False`` so their text stays inspectable without double-counting
+    the provider-reported total attached to the response message.
+    """
+    if message.get("counted") is False:
+        return 0
     stored = message.get("tokens")
     if isinstance(stored, int) and stored >= 0:
         return stored
@@ -208,6 +216,7 @@ def maybe_compact(
         "before_count": len(messages),
         "after_count": len(messages),
         "threshold": threshold,
+        "token_basis": "provider_total_per_exchange_else_estimate",
     }
     if before_total <= threshold:
         return messages, info
@@ -250,6 +259,7 @@ def maybe_compact(
             before_count=len(messages),
             after_count=len(new_messages),
             threshold=threshold,
+            token_basis=info["token_basis"],
             summary=_short(summary_text, 400),
         )
     return new_messages, info

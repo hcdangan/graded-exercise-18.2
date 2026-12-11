@@ -102,6 +102,32 @@ class TestCompaction(unittest.TestCase):
         self.assertIn("P01", summary)
         self.assertGreaterEqual(len(messages), 1)
 
+    def test_prompt_context_messages_are_not_double_counted(self):
+        messages = [
+            {"role": "system", "content": "p" * 10000, "node": "writer", "turn": 1,
+             "tokens": 2500, "counted": False, "token_source": "estimate"},
+            {"role": "assistant", "content": "ok", "node": "writer", "turn": 1,
+             "tokens": 900, "token_source": "provider"},
+        ]
+        state = sample_state(messages=messages)
+        _, info = maybe_compact(state)
+        self.assertFalse(info["compacted"])
+        self.assertEqual(info["before_total"], 900)
+
+    def test_provider_token_count_can_trigger_compaction(self):
+        messages = [
+            {"role": "system", "content": "prompt", "node": "writer", "turn": 1,
+             "tokens": 4000, "counted": False, "token_source": "estimate"},
+            {"role": "assistant", "content": "response", "node": "writer", "turn": 1,
+             "tokens": 8100, "token_source": "provider"},
+            {"role": "tool", "content": "mcp output", "node": "researcher", "turn": 1,
+             "tokens": 50, "token_source": "estimate"},
+        ]
+        state = sample_state(messages=messages)
+        _, info = maybe_compact(state)
+        self.assertTrue(info["compacted"])
+        self.assertEqual(info["before_total"], 8150)
+
     def test_second_call_is_idempotent(self):
         big = [{"role": "user", "content": "y" * 20000, "node": "writer", "turn": 2, "tokens": 9000}]
         state = sample_state(messages=big)

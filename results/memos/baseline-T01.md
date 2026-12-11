@@ -1,24 +1,32 @@
 MEMORANDUM
 
-To: Strategy Team
-From: Market Research
-Re: Rooftop Solar Installation Trends in Northstar (2024–2025)
+To: Research Committee
+From: Market Analysis Team
+Re: Rooftop Solar Installation Trends in Northstar, 2024-2025
 
-Summary
-Northstar added 120 megawatts (MW) of new rooftop solar capacity in 2025, up 20% from 100 MW in 2024 [P01]. Growth was driven mainly by the residential segment, while commercial growth slowed.
+PURPOSE
+This memo assesses recent rooftop solar installation trends in Northstar using only the supplied research corpus.
 
-Findings
-Total capacity. Installations rose from 100 MW to 120 MW year over year, a net addition of 20 MW [P01]. The corpus measures new capacity, not electricity generated [P01].
+KEY FINDINGS
 
-Residential vs. commercial. Residential installations increased from 40 MW to 55 MW (+15 MW; +37.5%), whereas commercial installations rose from 60 MW to 65 MW (+5 MW; +8.3%) [P02]. Consequently, residential's share of annual installations grew from 40% to roughly 46%, and commercial's share fell from 60% to roughly 54%. Residential systems contributed about three-quarters (15 of 20 MW) of net capacity growth.
+Overall capacity. New rooftop solar installations in Northstar reached 120 megawatts (MW) in 2025, up from 100 MW in 2024 — an increase of 20 MW, or 20%. The figures measure newly installed capacity, not electricity generated [P01].
 
-Adjacent indicator. Solara sold 4,000 home battery units in 2025 versus 3,000 in 2024, and its average installed battery price declined from 8,000 to 7,600 credits, excluding maintenance [P03][P04]. This suggests improving economics for paired storage, but Solara's sales do not represent the entire market [P03].
+Residential segment. Residential installations increased from 40 MW to 55 MW, a gain of 15 MW (37.5%) [P02]. This is the fastest-growing category in percentage terms.
 
-Limitations
-The corpus contains no data on the number of installations, system sizes, solar equipment prices, incentives, or actual generation, and it offers no sub-regional detail. Battery figures cover a single firm and exclude maintenance costs [P03][P04]. Conclusions are therefore limited to relative capacity growth and segment mix, not total market size or profitability.
+Commercial segment. Commercial installations increased from 60 MW to 65 MW, a gain of 5 MW (8.3%) [P02]. Commercial remains the larger segment in absolute terms but expanded more slowly.
 
-Footnotes
-[P01] Northstar installed rooftop solar capacity, 2024–2025.
-[P02] Residential and commercial rooftop solar installations, 2024–2025.
-[P03] Solara home battery unit sales, 2024–2025.
-[P04] Solara average installed home battery price, 2024–2025.
+Mix shift. Residential supply accounted for 15 of the 20 MW of net new capacity, or roughly 75% of total growth. Residential was 40% of annual installations in 2024 (40 of 100 MW) and about 46% in 2025 (55 of 120 MW), indicating a gradual shift toward homes [P01][P02].
+
+Complementary storage. Solara sold 4,000 home battery units in 2025, up from 3,000 in 2024, while its average installed price fell from 8,000 to 7,600 credits [P03][P04]. However, these sales represent one firm only, not the whole market, and prices exclude maintenance [P03][P04].
+
+ASSESSMENT
+Northstar's rooftop solar market is growing at a healthy pace, led by residential adopters. Lower battery prices could plausibly support further residential uptake, but the corpus does not establish causality or cover policy, financing, or grid impacts.
+
+DATA LIMITATIONS
+The evidence covers only two years (2024-2025) and a single region, with no quarterly patterns, generation/output data, installer counts, or pricing for solar panels themselves. Battery figures come from one vendor and exclude maintenance costs. Two years of data cannot confirm long-term trends.
+
+FOOTNOTES
+[P01] Northstar regional rooftop solar capacity statistics, 2024-2025.
+[P02] Northstar residential and commercial rooftop solar installations, 2024-2025.
+[P03] Solara home battery unit sales in Northstar, 2024-2025.
+[P04] Solara average installed home battery prices, 2024-2025.

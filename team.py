@@ -29,7 +29,7 @@ import sys
 import threading
 from dataclasses import dataclass, replace
 from pathlib import Path
-from typing import Any, Literal, TypedDict
+from typing import Any, Literal, NotRequired, TypedDict
 
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command
@@ -115,6 +115,8 @@ class Message(TypedDict):
     node: str
     turn: int
     tokens: int
+    counted: NotRequired[bool]
+    token_source: NotRequired[str]
 
 
 class State(TypedDict, total=False):
@@ -474,8 +476,58 @@ def routing_decision(state: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:
     }
 
 
-def _message(role: str, content: str, node: str, turn: int) -> Message:
-    return Message(role=role, content=content, node=node, turn=turn, tokens=estimate_tokens(content))
+def _message(
+    role: str,
+    content: str,
+    node: str,
+    turn: int,
+    *,
+    counted: bool = True,
+    tokens: int | None = None,
+    token_source: str = "estimate",
+) -> Message:
+    """Build one JSON-serialisable log entry.
+
+    Prompt-context entries use ``counted=False``; the matching response entry carries
+    the provider-reported total when available, so the compaction trigger uses actual
+    exchange tokens instead of double-counting prompt text and response text.
+    """
+    message = Message(
+        role=role,
+        content=content,
+        node=node,
+        turn=turn,
+        tokens=estimate_tokens(content) if tokens is None else int(tokens),
+        counted=counted,
+        token_source=token_source,
+    )
+    return message
+
+
+def _provider_total(result: Any) -> int | None:
+    """Provider-reported total tokens for one chat call, or ``None``."""
+    usage = getattr(result, "usage", None)
+    if isinstance(usage, dict) and isinstance(usage.get("total_tokens"), int):
+        return int(usage["total_tokens"])
+    return None
+
+
+def _provider_message(
+    role: str,
+    content: str,
+    node: str,
+    turn: int,
+    result: Any,
+) -> Message:
+    total = _provider_total(result)
+    return _message(
+        role,
+        content,
+        node,
+        turn,
+        tokens=total,
+        token_source="provider" if total is not None else "estimate_missing_usage",
+    )
 
 
 def _record_usage(state: dict[str, Any], entry: dict[str, Any]) -> dict[str, Any]:
@@ -543,8 +595,9 @@ def planner(state: State) -> Command:
         "plan": plan,
         "pending_role": None,
         "messages": list(state.get("messages", [])) + [
-            _message("user", f"Topic: {state.get('topic', '')}", "planner", int(state.get("turn_count", 0))),
-            _message("assistant", "plan: " + " | ".join(plan), "planner", int(state.get("turn_count", 0))),
+            _message("system", _PLANNER_SYSTEM, "planner", int(state.get("turn_count", 0)), counted=False),
+            _message("user", f"Topic: {state.get('topic', '')}", "planner", int(state.get("turn_count", 0)), counted=False),
+            _provider_message("assistant", "plan: " + " | ".join(plan), "planner", int(state.get("turn_count", 0)), result),
         ],
     }
     _persist(state, updates, topic_id)
@@ -665,6 +718,9 @@ async def _mcp_search_corpus(queries: list[str], limit: int = 5) -> tuple[list[S
                     "limit": limit,
                     "returned": len(snippets),
                     "sources": sorted({snippet["source"] for snippet in snippets}),
+                    # Full per-query payload for the message log; traces keep the
+                    # compact source-ID summary only.
+                    "snippets": snippets,
                 })
                 merged.extend(snippets)
     return merged, calls
@@ -791,9 +847,15 @@ def supervisor(state: State) -> Command:
 
     messages = list(state.get("messages", []))
     if model_result is not None:
-        messages.append(_message("system", _SUPERVISOR_SYSTEM, "supervisor", turn))
-        messages.append(_message("user", _supervisor_state_view(working), "supervisor", turn))
-        messages.append(_message("assistant", f"routing decision: {target} ({reason}); model proposal: {proposal}", "supervisor", turn))
+        messages.append(_message("system", _SUPERVISOR_SYSTEM, "supervisor", turn, counted=False))
+        messages.append(_message("user", _supervisor_state_view(working), "supervisor", turn, counted=False))
+        messages.append(_provider_message(
+            "assistant",
+            f"routing decision: {target} ({reason}); model proposal: {proposal}",
+            "supervisor",
+            turn,
+            model_result,
+        ))
     else:
         messages.append(_message("assistant", f"routing decision: {target} ({reason})", "supervisor", turn))
     updates["messages"] = messages
@@ -842,7 +904,7 @@ def researcher(state: State) -> Command:
         trace.event("researcher", "mcp_error", error_type=type(exc).__name__)
         raise
     for call in calls:
-        trace.event("researcher", "mcp_query", **call)
+        trace.event("researcher", "mcp_query", **{key: value for key, value in call.items() if key != "snippets"})
 
     selected = select_snippets(merged, str(state.get("topic", "")))
     trace.event(
@@ -854,13 +916,29 @@ def researcher(state: State) -> Command:
         sources=[snippet["source"] for snippet in selected],
     )
 
-    messages = list(state.get("messages", [])) + [
-        _message("tool", json.dumps({
+    turn = int(state.get("turn_count", 0))
+    messages = list(state.get("messages", []))
+    for call in calls:
+        messages.append(_message(
+            "tool",
+            json.dumps({
+                "query": call["query"],
+                "limit": call["limit"],
+                "result": call.get("snippets", []),
+            }, ensure_ascii=False),
+            "researcher",
+            turn,
+        ))
+    messages.append(_message(
+        "tool",
+        json.dumps({
             "queries": queries,
             "merged_evidence": [{"source": item["source"], "text": item["text"]} for item in merged],
             "selected": selected,
-        }, ensure_ascii=False)[:6000], "researcher", int(state.get("turn_count", 0))),
-    ]
+        }, ensure_ascii=False),
+        "researcher",
+        turn,
+    ))
     updates = {
         "snippets": selected,
         "mcp_calls": int(state.get("mcp_calls", 0)) + len(calls),
@@ -926,12 +1004,15 @@ def writer(state: State) -> Command:
     except ValueError as exc:
         memo, problems = None, [str(exc)]
 
+    second: ChatResult | None = None
+    repair_prompt = ""
     if memo is None:
         trace.event("writer", "repair_attempt", problems=problems)
+        repair_prompt = ("Your previous output was invalid JSON or had the wrong shape: "
+                         + "; ".join(problems) + ". Return a corrected JSON object only.")
         repair_messages = messages + [
             {"role": "assistant", "content": result.content},
-            {"role": "user", "content": "Your previous output was invalid JSON or had the wrong shape: "
-                                       + "; ".join(problems) + ". Return a corrected JSON object only."},
+            {"role": "user", "content": repair_prompt},
         ]
         second = chat(runtime.settings.main, repair_messages, temperature=0.0, timeout=MODEL_TIMEOUT_SECONDS)
         updates.update(_record_usage({**state, **updates}, _usage_entry("writer_repair", second)))
@@ -956,11 +1037,16 @@ def writer(state: State) -> Command:
         provider_tokens=(updates.get("per_call_usage") or [{}])[-1].get("usage", {}) if updates.get("per_call_usage") else {},
     )
 
-    log = list(state.get("messages", [])) + [
-        _message("system", _WRITER_SYSTEM, "writer", int(state.get("turn_count", 0))),
-        _message("user", _writer_user_prompt(state), "writer", int(state.get("turn_count", 0))),
-        _message("assistant", render_memo(memo), "writer", int(state.get("turn_count", 0))),
-    ]
+    turn = int(state.get("turn_count", 0))
+    log = list(state.get("messages", []))
+    log.append(_message("system", _WRITER_SYSTEM, "writer", turn, counted=False))
+    log.append(_message("user", _writer_user_prompt(state), "writer", turn, counted=False))
+    if second is not None:
+        log.append(_provider_message("assistant", result.content, "writer", turn, result))
+        log.append(_message("user", repair_prompt, "writer", turn, counted=False))
+        log.append(_provider_message("assistant", second.content, "writer", turn, second))
+    else:
+        log.append(_provider_message("assistant", raw_content, "writer", turn, result))
     updates.update({
         "draft_memo": memo,
         "review_verdict": None,
@@ -1022,11 +1108,20 @@ def _laya_questions(variant: int) -> dict[str, dict[str, Any]]:
     }
 
 
-def _laya_pass(runtime: Runtime, memo: Memo, variant: int) -> dict[str, Any]:
+def _laya_pass(
+    runtime: Runtime,
+    memo: Memo,
+    variant: int,
+    *,
+    turn: int = 0,
+    log: list[Message] | None = None,
+) -> dict[str, Any]:
     """One System One (Laya) review pass over the whole memo, chunked to its context cap.
 
     The memo and rubric are its only inputs.  Hard deterministic checks remain
-    authoritative in :func:`reviewer_hard_checks`.
+    authoritative in :func:`reviewer_hard_checks`.  Every chunk prompt and answer is
+    appended to ``log`` (when supplied) so the compaction trigger sees the real
+    reviewer exchange, not just its one-line verdict.
     """
     cfg = runtime.settings.system_one
     vote: dict[str, Any] = {"variant": variant, "model": None, "decision": None, "confidence": None,
@@ -1039,20 +1134,43 @@ def _laya_pass(runtime: Runtime, memo: Memo, variant: int) -> dict[str, Any]:
     decisions: list[str] = []
     confidences: list[float] = []
     reasons: list[str] = []
-    usage_tokens = 0
+    usage_input = 0
+    usage_output = 0
+    last_answers: dict[str, Any] = {}
     for index, chunk in enumerate(chunks):
         state = {"memo_chunk": chunk, "rubric": "\n".join(RUBRIC),
                  "chunk_index": index + 1, "chunk_total": len(chunks)}
+        questions = _laya_questions(variant)
+        if log is not None:
+            log.append(_message(
+                "user",
+                json.dumps({"state": state, "questions": questions}, ensure_ascii=False),
+                "reviewer_laya",
+                turn,
+                counted=False,
+            ))
         try:
-            result = laya_decide(cfg, state, _laya_questions(variant), timeout=LAYA_TIMEOUT_SECONDS)
+            result = laya_decide(cfg, state, questions, timeout=LAYA_TIMEOUT_SECONDS)
         except Exception as exc:  # noqa: BLE001 - hard checks still decide the verdict
             vote["error"] = type(exc).__name__
+            vote["usage_incomplete"] = True
             vote["reasons"] = reasons
+            vote["usage"] = {"input_tokens": usage_input, "output_tokens": usage_output,
+                             "total_tokens": usage_input + usage_output}
+            if log is not None:
+                log.append(_message("assistant", f"System One error: {type(exc).__name__}",
+                                    "reviewer_laya", turn, counted=False))
             return vote
         vote["model"] = result.model
         usage = result.usage if isinstance(result.usage, dict) else {}
-        usage_tokens += int(usage.get("input_tokens", 0) or 0) + int(usage.get("output_tokens", 0) or 0)
+        input_tokens = int(usage.get("input_tokens", 0) or 0)
+        output_tokens = int(usage.get("output_tokens", 0) or 0)
+        if not input_tokens and not output_tokens and isinstance(usage.get("total_tokens"), int):
+            input_tokens = int(usage["total_tokens"])
+        usage_input += input_tokens
+        usage_output += output_tokens
         answers = result.answers
+        last_answers = answers
         choice = (answers.get("verdict") or {}).get("choice")
         confidence = (answers.get("verdict") or {}).get("confidence")
         if choice in {"accept", "revise"}:
@@ -1066,13 +1184,27 @@ def _laya_pass(runtime: Runtime, memo: Memo, variant: int) -> dict[str, Any]:
             reasons.append(f"System One {label}: tone/structure needs work")
         if choice == "revise" and not reasons:
             reasons.append(f"System One {label}: verdict revise")
+        if log is not None:
+            chunk_total = input_tokens + output_tokens
+            log.append(_message(
+                "assistant",
+                json.dumps(answers, ensure_ascii=False),
+                "reviewer_laya",
+                turn,
+                tokens=chunk_total if chunk_total else None,
+                token_source="provider" if chunk_total else "estimate_missing_usage",
+            ))
     vote["decision"] = "revise" if "revise" in decisions else ("accept" if decisions else None)
     vote["confidence"] = round(sum(confidences) / len(confidences), 4) if confidences else None
     if vote["decision"] == "revise" and not reasons:
         reasons.append("System One: verdict revise")
     vote["reasons"] = reasons
-    vote["usage"] = {"input_tokens": usage_tokens, "output_tokens": 0}
-    vote["answers"] = {key: value for key, value in answers.items()}
+    vote["usage"] = {
+        "input_tokens": usage_input,
+        "output_tokens": usage_output,
+        "total_tokens": usage_input + usage_output,
+    }
+    vote["answers"] = last_answers
     return vote
 
 
@@ -1087,12 +1219,14 @@ def reviewer(state: State) -> Command:
 
     checks = reviewer_hard_checks(memo)
     votes: list[dict[str, Any]] = []
+    turn = int(state.get("turn_count", 0))
+    laya_log: list[Message] = []
     laya_available = runtime.settings.system_one is not None
     if runtime.review_mode == "vote" and laya_available:
-        votes.append(_laya_pass(runtime, memo, 0))
-        votes.append(_laya_pass(runtime, memo, 1))
+        votes.append(_laya_pass(runtime, memo, 0, turn=turn, log=laya_log))
+        votes.append(_laya_pass(runtime, memo, 1, turn=turn, log=laya_log))
     elif laya_available:
-        votes.append(_laya_pass(runtime, memo, 0))
+        votes.append(_laya_pass(runtime, memo, 0, turn=turn, log=laya_log))
 
     reasons: list[str] = []
     valid_votes = [vote for vote in votes if vote.get("decision") in {"accept", "revise"}]
@@ -1154,12 +1288,17 @@ def reviewer(state: State) -> Command:
                 "usage": {"input_tokens": input_tokens, "output_tokens": output_tokens, "total_tokens": input_tokens + output_tokens},
             }
             usage_updates = _record_usage({**state, **usage_updates}, entry)
+    if any(vote.get("usage_incomplete") for vote in votes):
+        # A failed System One call may have consumed tokens that were not reported.
+        # Do not present a partial sum as the run's total.
+        usage_updates["usage_complete"] = False
+        usage_updates["total_tokens"] = None
 
-    messages = list(state.get("messages", [])) + [
+    messages = list(state.get("messages", [])) + laya_log + [
         _message("user", f"review inputs: memo {checks['metrics']['total_words']} rendered words in "
                           f"{sum(vote.get('chunks', 0) for vote in votes[:1]) or 1} System One chunks; "
-                          f"static rubric: {len(RUBRIC)} rules", "reviewer", int(state.get("turn_count", 0))),
-        _message("assistant", f"review verdict: {decision}; reasons: {' | '.join(reasons)}", "reviewer", int(state.get("turn_count", 0))),
+                          f"static rubric: {len(RUBRIC)} rules", "reviewer", turn),
+        _message("assistant", f"review verdict: {decision}; reasons: {' | '.join(reasons)}", "reviewer", turn),
     ]
     updates = {
         "review_verdict": verdict,
@@ -1304,11 +1443,16 @@ def run_topic(topic: str, topic_id: str) -> dict[str, Any]:
             config={"recursion_limit": RECURSION_LIMIT, "configurable": {"thread_id": topic_id}},
         )
     except Exception as exc:  # noqa: BLE001 - persist a sanitized error, then re-raise
-        state["status"] = "error"
-        state["status_reason"] = f"{type(exc).__name__}: {exc}"[:300]
-        save_scratchpad(topic_id, state)
+        # Preserve the latest node state (each node persists after it finishes) instead
+        # of overwriting it with the pre-invocation state.
+        latest = load_scratchpad(topic_id, log=trace)
+        failed_state = dict(latest["state"]) if latest and isinstance(latest.get("state"), dict) else dict(state)
+        failed_state["status"] = "error"
+        failed_state["status_reason"] = f"{type(exc).__name__}: {exc}"[:300]
+        save_scratchpad(topic_id, failed_state)
         trace.event("run", "error", error_type=type(exc).__name__, message=str(exc)[:200])
-        trace.event("run", "end", status="error", turns=int(state.get("turn_count", 0)), mcp_calls=int(state.get("mcp_calls", 0)))
+        trace.event("run", "end", status="error", turns=int(failed_state.get("turn_count", 0)),
+                    mcp_calls=int(failed_state.get("mcp_calls", 0)))
         trace.close()
         raise
 
